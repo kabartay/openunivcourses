@@ -12,6 +12,17 @@ export const TOPICS = [
 export const LEVELS = ['intro', 'intermediate', 'advanced'];
 export const TERMS = ['S', 'F', 'W', 'U']; // Spring, Fall, Winter, Summer
 
+// Display names for the page: card badges and filter buttons.
+export const TOPIC_LABELS = {
+  'machine-learning': 'Machine learning', 'deep-learning': 'Deep learning', nlp: 'NLP',
+  'computer-vision': 'Computer vision', 'reinforcement-learning': 'Reinforcement learning',
+  'generative-models': 'Generative models', llms: 'LLMs', 'learning-theory': 'Learning theory',
+  'math-for-ml': 'Math for ML', 'probabilistic-models': 'Probabilistic models', healthcare: 'Healthcare',
+  biology: 'Biology', 'creative-ai': 'Creative AI', 'ai-foundations': 'AI foundations',
+  'data-science': 'Data science', programming: 'Programming', multimodal: 'Multimodal', mlops: 'MLOps',
+};
+export const LEVEL_LABELS = { intro: 'Intro', intermediate: 'Intermediate', advanced: 'Advanced' };
+
 const text = (min = 1) => z.string().trim().min(min);
 const https = z.string().url().regex(/^https:\/\//, 'must start with https://');
 

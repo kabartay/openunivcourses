@@ -4,6 +4,7 @@ import { getCollection } from 'astro:content';
 import yaml from 'js-yaml';
 import Base from '../layouts/Base.astro';
 import CourseCard from '../components/CourseCard.astro';
+import { LEVELS, LEVEL_LABELS, TOPIC_LABELS } from '../data/schema.mjs';
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 
@@ -20,41 +21,95 @@ const sections = universities
   .map((u) => ({ uni: u.data, courses: courses.filter((c) => c.data.university.id === u.id).map((c) => c.data) }))
   .filter((s) => s.courses.length > 0);
 
-const editions = courses.flatMap((c) => c.data.editions);
+const all = courses.map((c) => c.data);
+const editions = all.flatMap((c) => c.editions);
 const years = editions.map((e) => e.year);
 const stats = [
-  { value: courses.length, label: 'Courses' },
+  { value: all.length, label: 'Courses' },
   { value: sections.length, label: 'Universities' },
   { value: editions.filter((e) => e.video).length, label: 'Lecture video sets' },
   { value: `${Math.min(...years)}–${Math.max(...years)}`, label: 'Editions' },
 ];
 const shorts = sections.map((s) => s.uni.short);
 const uniList = `${shorts.slice(0, -1).join(', ')} and ${shorts.at(-1)}`;
-const description = `${courses.length} free machine-learning courses from ${uniList}: lectures, notes and assignments, with every yearly edition linked.`;
+const description = `${all.length} free machine-learning courses from ${uniList}: lectures, notes and assignments, with every yearly edition linked.`;
+
+// Filter buttons with course counts. Topics used by at least four courses show first; the rest
+// sit behind "More topics".
+const count = (test: (c: (typeof all)[number]) => boolean) => all.filter(test).length;
+const levels = LEVELS.map((l) => ({ id: l, label: LEVEL_LABELS[l as keyof typeof LEVEL_LABELS], n: count((c) => c.level === l) }));
+const topics = Object.entries(TOPIC_LABELS)
+  .map(([id, label]) => ({ id, label, n: count((c) => c.topics.includes(id as never)) }))
+  .filter((t) => t.n > 0)
+  .sort((a, b) => b.n - a.n);
+const mainTopics = topics.filter((t) => t.n >= 4);
+const moreTopics = topics.filter((t) => t.n < 4);
+const withVideos = count((c) => c.editions.some((e) => e.video));
 ---
 
 <Base title="Free ML Courses from Top Universities" description={description}>
   <div class="container">
-    <header class="header">
+    <header class="header" id="top">
       <img class="site-logo" src={`${base}images/logo.svg`} alt="" width="72" height="72" />
       <h1>Free ML Courses</h1>
       <p>Machine-learning courses from leading universities, gathered in one searchable page. Every course is free to follow online.</p>
-      <div class="search-bar">
-        <label for="search" class="visually-hidden">Search courses</label>
-        <input type="search" id="search" placeholder="Search courses, universities or topics…" autocomplete="off" />
-      </div>
-      <p class="visually-hidden" id="search-status" role="status" aria-live="polite"></p>
+      <ul class="stats" aria-label="Collection at a glance">
+        {stats.map((s) => (
+          <li class="stat"><span class="stat-number">{s.value}</span><span class="stat-label">{s.label}</span></li>
+        ))}
+      </ul>
     </header>
 
-    <ul class="stats" aria-label="Collection at a glance">
-      {stats.map((s) => (
-        <li class="stat"><span class="stat-number">{s.value}</span><span class="stat-label">{s.label}</span></li>
-      ))}
-    </ul>
-
-    <p class="legend"><span class="legend-video">Red YT</span> buttons open the lecture videos; the others open the course page for that year. Symbols mark the term: <span class="season season--w" aria-hidden="true">&#10052;&#xFE0E;</span>Winter, <span class="season season--s" aria-hidden="true">&#10047;</span>Spring, <span class="season season--u" aria-hidden="true">&#9728;&#xFE0E;</span>Summer, <span class="season season--f" aria-hidden="true">&#127809;</span>Fall. Links open in a new tab.</p>
+    <div class="toolbar" role="search">
+      <div class="search-bar">
+        <label for="search" class="visually-hidden">Search courses</label>
+        <input type="search" id="search" placeholder="Search courses or topics" autocomplete="off" />
+        <kbd class="search-hint" aria-hidden="true">/</kbd>
+      </div>
+      <p class="search-status"><span id="search-status" role="status" aria-live="polite">{all.length} courses</span>
+        <button type="button" class="link-button" id="clear-all" hidden>Clear search and filters</button></p>
+    </div>
 
     <main id="courses">
+      <div class="filters" id="filters" hidden>
+        <div class="filter-group" role="group" aria-labelledby="f-level">
+          <span class="filter-label" id="f-level">Level</span>
+          {levels.map((l) => (
+            <button type="button" class="chip" data-filter="level" data-value={l.id} aria-pressed="false">{l.label}<span class="chip-count">{l.n}</span></button>
+          ))}
+          <span class="filter-label" id="f-video">Videos</span>
+          <button type="button" class="chip" data-filter="video" data-value="1" aria-pressed="false" aria-describedby="f-video">Has lecture videos<span class="chip-count">{withVideos}</span></button>
+        </div>
+        <div class="filter-group" role="group" aria-labelledby="f-topic">
+          <span class="filter-label" id="f-topic">Topic</span>
+          {mainTopics.map((t) => (
+            <button type="button" class="chip" data-filter="topic" data-value={t.id} aria-pressed="false">{t.label}<span class="chip-count">{t.n}</span></button>
+          ))}
+          <button type="button" class="chip chip--more" id="more-topics-toggle" aria-expanded="false" aria-controls="more-topics">More topics</button>
+          <span id="more-topics" class="more-topics" hidden>
+            {moreTopics.map((t) => (
+              <button type="button" class="chip" data-filter="topic" data-value={t.id} aria-pressed="false">{t.label}<span class="chip-count">{t.n}</span></button>
+            ))}
+          </span>
+        </div>
+      </div>
+
+      <nav class="uni-nav" aria-label="Universities">
+        <ul>
+          {sections.map(({ uni, courses }) => (
+            <li><a href={`#${uni.id}`}><img src={`${base}images/logos/${uni.logo}`} alt="" width="22" height="22" loading="lazy" />{uni.short}<span class="chip-count">{courses.length}</span></a></li>
+          ))}
+        </ul>
+      </nav>
+
+      <p class="legend">
+        <span class="course-link video-link sample">YT25</span> lecture videos
+        <span class="course-link sample">2025</span> course page for that year. Symbols mark the term:
+        <span class="season season--w" aria-hidden="true">&#10052;&#xFE0E;</span>Winter, <span class="season season--s" aria-hidden="true">&#10047;</span>Spring,
+        <span class="season season--u" aria-hidden="true">&#9728;&#xFE0E;</span>Summer, <span class="season season--f" aria-hidden="true">&#127809;</span>Fall.
+        Links open in a new tab.
+      </p>
+
       {sections.map(({ uni, courses }) => (
         <section class="university-section" id={uni.id} aria-labelledby={`${uni.id}-name`}>
           <div class="university-header">
@@ -67,23 +122,34 @@ const description = `${courses.length} free machine-learning courses from ${uniL
           </div>
         </section>
       ))}
-      <p class="no-results" id="no-results" hidden>No courses match your search.</p>
+      <div class="no-results" id="no-results" hidden>
+        <p>No courses match your search.</p>
+        <p><button type="button" class="link-button" id="clear-empty">Clear search and filters</button> or
+          <a href="https://github.com/kabartay/openunivcourses/issues/new?template=suggest-a-course.yml">suggest a course</a>.</p>
+      </div>
     </main>
 
     <footer class="footer">
       <p>Know a free course that belongs here? <a href="https://github.com/kabartay/openunivcourses/issues/new?template=suggest-a-course.yml">Suggest it on GitHub</a>.</p>
-      <p class="footer-small">Course content belongs to its universities and lecturers; this page only links to it. · <a href="https://github.com/kabartay/openunivcourses">Source</a> · MIT License</p>
+      <p class="footer-small">Course content belongs to its universities and lecturers; this page only links to it. · <a href="https://github.com/kabartay/openunivcourses">Source</a> · MIT License · <a href="#top">Back to top</a></p>
     </footer>
   </div>
+  <a href="#top" class="to-top" id="to-top" hidden><span aria-hidden="true">↑</span> Top</a>
 
   <script>
-    // Filter cards by the search box; sections with no matching card hide entirely.
+    // Search and filters: a card shows when it matches every search word and every chosen filter;
+    // a section with no matching card hides entirely. The state is kept in the address bar
+    // (?q=transformers&level=intro&topic=nlp&video=1), so it survives a reload and can be shared.
     const input = document.getElementById('search') as HTMLInputElement;
     const sections = [...document.querySelectorAll<HTMLElement>('.university-section')];
+    const cards = [...document.querySelectorAll<HTMLElement>('.course-card')];
     const empty = document.getElementById('no-results') as HTMLElement;
     const status = document.getElementById('search-status') as HTMLElement;
-    const total = document.querySelectorAll('.course-card').length;
+    const clearAll = document.getElementById('clear-all') as HTMLButtonElement;
+    const filtersBox = document.getElementById('filters') as HTMLElement;
+    const chips = [...document.querySelectorAll<HTMLButtonElement>('.chip[data-filter]')];
     const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const filters: Record<string, string> = {}; // level, topic, video: one value each
 
     // Short terms ("rl", "ml") match whole words only, so "rl" does not match "real-world".
     const matcher = (term: string) => {
@@ -91,6 +157,10 @@ const description = `${courses.length} free machine-learning courses from ${uniL
       const re = new RegExp(`(^|[^a-z0-9])${escape(term)}($|[^a-z0-9])`);
       return (text: string) => re.test(text);
     };
+    const fits = (card: HTMLElement) =>
+      (!filters.level || card.dataset.level === filters.level) &&
+      (!filters.topic || (card.dataset.topics ?? '').split(' ').includes(filters.topic)) &&
+      (!filters.video || card.dataset.video === '1');
 
     function apply() {
       const tests = input.value.toLowerCase().split(/\s+/).filter(Boolean).map(matcher);
@@ -98,24 +168,89 @@ const description = `${courses.length} free machine-learning courses from ${uniL
       for (const section of sections) {
         let visible = 0;
         for (const card of section.querySelectorAll<HTMLElement>('.course-card')) {
-          const text = card.dataset.search ?? '';
-          const match = tests.every((test) => test(text));
+          const match = fits(card) && tests.every((test) => test(card.dataset.search ?? ''));
           card.hidden = !match;
           if (match) visible++;
         }
         section.hidden = visible === 0;
         shown += visible;
       }
+      const active = tests.length > 0 || Object.keys(filters).length > 0;
       empty.hidden = shown > 0;
-      status.textContent = tests.length ? `${shown} of ${total} courses shown` : '';
-      // Keep the search in the address bar, so it survives a reload and can be shared: ?q=transformers
+      clearAll.hidden = !active;
+      status.textContent = active ? `${shown} of ${cards.length} courses` : `${cards.length} courses`;
+      for (const chip of chips) chip.setAttribute('aria-pressed', String(filters[chip.dataset.filter!] === chip.dataset.value));
       const url = new URL(location.href);
-      input.value.trim() ? url.searchParams.set('q', input.value.trim()) : url.searchParams.delete('q');
+      const q = input.value.trim();
+      q ? url.searchParams.set('q', q) : url.searchParams.delete('q');
+      for (const key of ['level', 'topic', 'video']) filters[key] ? url.searchParams.set(key, filters[key]) : url.searchParams.delete(key);
       history.replaceState(null, '', url);
     }
 
+    function reset() {
+      input.value = '';
+      for (const key of Object.keys(filters)) delete filters[key];
+      apply();
+      input.focus();
+    }
+
+    // A chip toggles its filter; choosing another value in the same group replaces it.
+    filtersBox.addEventListener('click', (event) => {
+      const chip = (event.target as Element).closest<HTMLButtonElement>('.chip[data-filter]');
+      if (!chip) return;
+      const key = chip.dataset.filter!;
+      filters[key] === chip.dataset.value ? delete filters[key] : (filters[key] = chip.dataset.value!);
+      apply();
+    });
+    const moreToggle = document.getElementById('more-topics-toggle') as HTMLButtonElement;
+    const moreTopics = document.getElementById('more-topics') as HTMLElement;
+    moreToggle.addEventListener('click', () => {
+      moreTopics.hidden = !moreTopics.hidden;
+      moreToggle.setAttribute('aria-expanded', String(!moreTopics.hidden));
+      moreToggle.textContent = moreTopics.hidden ? 'More topics' : 'Fewer topics';
+    });
+
     input.addEventListener('input', apply);
-    const q = new URLSearchParams(location.search).get('q');
-    if (q) { input.value = q; apply(); }
+    input.addEventListener('keydown', (event) => { if (event.key === 'Escape' && input.value) { event.preventDefault(); input.value = ''; apply(); } });
+    clearAll.addEventListener('click', reset);
+    document.getElementById('clear-empty')!.addEventListener('click', reset);
+
+    // "/" jumps to the search box from anywhere on the page, unless the reader is typing.
+    document.addEventListener('keydown', (event) => {
+      if (event.key !== '/' || event.ctrlKey || event.metaKey || event.altKey) return;
+      const el = document.activeElement as HTMLElement | null;
+      if (el && (el.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(el.tagName))) return;
+      event.preventDefault();
+      input.focus();
+      input.select();
+    });
+
+    // "+N" shows a card's older editions; the button then reads "Less".
+    document.getElementById('courses')!.addEventListener('click', (event) => {
+      const toggle = (event.target as Element).closest<HTMLButtonElement>('.more-toggle');
+      if (!toggle) return;
+      const card = toggle.closest('.course-card')!;
+      const open = card.classList.toggle('is-expanded');
+      const title = card.querySelector('.course-title')?.textContent ?? '';
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.textContent = open ? 'Less' : `+${toggle.dataset.count}`;
+      toggle.setAttribute('aria-label', open ? `Show fewer editions of ${title}` : `Show ${toggle.dataset.count} more editions of ${title}`);
+    });
+
+    // A "Top" button appears once the reader is more than a screen down the page.
+    const toTop = document.getElementById('to-top') as HTMLElement;
+    const onScroll = () => { toTop.hidden = scrollY < innerHeight * 1.5; };
+    addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    filtersBox.hidden = false;
+    const params = new URLSearchParams(location.search);
+    input.value = params.get('q') ?? '';
+    for (const key of ['level', 'topic', 'video']) {
+      const value = params.get(key);
+      if (value && chips.some((c) => c.dataset.filter === key && c.dataset.value === value)) filters[key] = value;
+    }
+    if (filters.topic && moreTopics.querySelector(`[data-value="${filters.topic}"]`)) moreToggle.click();
+    apply();
   </script>
 </Base>
