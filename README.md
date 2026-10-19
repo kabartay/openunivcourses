@@ -30,7 +30,14 @@ again every year under a new URL. This project gathers them on one page: every c
 a short description and a link to each year it was offered, so you can pick the most
 recent edition or the one whose lectures were recorded.
 
-Type in the search bar to filter by course name, university or topic.
+- **Search and filters**: type a course name, code, university or topic, or filter by level,
+  topic and courses with lecture videos. Press `/` to jump to the search box. The search and
+  filters stay in the address, so a filtered view can be shared.
+- **Start here**: a few short learning paths through the list, for when you are not sure where to begin.
+- **Recently added**, a **New** badge on new courses, and an [Atom feed](https://kabartay.github.io/openunivcourses/feed.xml) of additions.
+- **Three color themes**, Paper, Slate and Dark, picked at the top right. Dark follows the
+  device setting until you choose.
+- **The data as JSON**: [`courses.json`](https://kabartay.github.io/openunivcourses/courses.json), for anyone who wants to reuse the list.
 
 ## What's in it
 
@@ -70,11 +77,13 @@ A broken or outdated link is worth [reporting](https://github.com/kabartay/openu
 
 ## Add a course or a new year
 
-All the content lives in two YAML files; the page is generated from them.
+All the content lives in three YAML files; the page is generated from them.
 
 - [`src/data/courses.yaml`](src/data/courses.yaml): one entry per course.
 - [`src/data/universities.yaml`](src/data/universities.yaml): name, short name, logo and website
   of each university. Logos are files in [`public/images/logos/`](public/images/logos/).
+- [`src/data/paths.yaml`](src/data/paths.yaml): the learning paths under "Start here", each a
+  short list of course ids with a one-line note.
 
 A new year of an existing course is one line under its `editions`:
 
@@ -92,16 +101,19 @@ A new year of an existing course is one line under its `editions`:
     - { year: 2025, term: S, url: "https://www.youtube.com/playlist?list=...", video: true }
 ```
 
-- `term` is optional: `W` Winter, `S` Spring, `U` Summer, `F` Fall. The button shows it after the year, e.g. `2026S`.
+- `term` is optional: `W` Winter, `S` Spring, `U` Summer, `F` Fall. The button shows it as a season symbol after the year.
 - `video: true` marks a lecture-video link; it shows as a red `YT25`-style button.
 - Editions can be listed in any order; the page shows lecture videos first, then course pages, each newest first.
 - Every URL must start with `https://`, and a description can be at most 150 characters (so every card keeps the same four-line layout).
 - `topics` (up to three) and `level` (`intro`, `intermediate`, `advanced`) use the fixed lists
-  at the top of `courses.yaml`.
+  at the top of `courses.yaml`. Both show on the card and drive the filters.
+- `added: "2026-10-19"` on a new course (or on a new edition of a listed one) puts it in
+  "Recently added" and the feed; a new course shows a New badge for 60 days.
+- A card with more than eight editions shows seven and a `+N` button for the rest.
 
 Every build checks the data first: an unknown field, a URL that is not https, an unknown university,
-a missing logo file, or two editions that would show the same button fails the build, naming the
-entry and the problem.
+a missing logo file, two editions that would show the same button, or a learning path that names
+an unknown course fails the build, naming the entry and the problem.
 
 ## How it's built
 
@@ -109,7 +121,10 @@ entry and the problem.
 the search. GitHub Actions builds every pull request, deploys `main` to GitHub Pages, and checks
 every course link once a week: course pages with [lychee](https://lychee.cli.rs), YouTube playlists
 through YouTube's oEmbed endpoint (a deleted playlist still answers its own page with HTTP 200).
-Broken links go into one issue, which closes itself once they are fixed.
+Broken links go into one issue, which closes itself once they are fixed. The same weekly run
+writes a freshness report into a second issue: courses whose newest edition is three or more
+years old, and next year's course pages it found by changing the year in a course's address
+(`scripts/check-stale.mjs`; it reports and never edits the data).
 
 To run it locally (Node 22.12 or newer; `.nvmrc` pins it):
 
@@ -121,6 +136,7 @@ npm run dev        # http://localhost:4321/openunivcourses/
 npm run validate   # check the data only
 npm run build      # validate, then build into dist/
 npm run check:youtube   # check every YouTube link
+npm run check:fresh     # freshness report into freshness-report.md
 ```
 
 The site is built for the `/openunivcourses` path. To serve it from another address, set both

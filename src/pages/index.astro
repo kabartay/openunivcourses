@@ -1,27 +1,19 @@
 ---
-import { readFileSync } from 'node:fs';
-import { getCollection } from 'astro:content';
-import yaml from 'js-yaml';
 import Base from '../layouts/Base.astro';
 import CourseCard from '../components/CourseCard.astro';
 import { LEVELS, LEVEL_LABELS, TOPIC_LABELS } from '../data/schema.mjs';
+import { additions, base, heading, homeUrl, loadData } from '../lib/site';
 
-const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
-
-// getCollection() returns entries sorted by id; the list is curated, so restore the file order.
-// Paths are relative to the project root, where `astro build` runs.
-const fileOrder = (path: string) =>
-  new Map((yaml.load(readFileSync(path, 'utf8')) as { id: string }[]).map((e, i) => [e.id, i]));
-const byOrder = (order: Map<string, number>) => (a: { id: string }, b: { id: string }) =>
-  (order.get(a.id) ?? 0) - (order.get(b.id) ?? 0);
-const universities = (await getCollection('universities')).sort(byOrder(fileOrder('src/data/universities.yaml')));
-const courses = (await getCollection('courses')).sort(byOrder(fileOrder('src/data/courses.yaml')));
-
+const home = homeUrl(Astro.site);
+const { universities, courses: all, paths } = await loadData();
 const sections = universities
-  .map((u) => ({ uni: u.data, courses: courses.filter((c) => c.data.university.id === u.id).map((c) => c.data) }))
+  .map((uni) => ({ uni, courses: all.filter((c) => c.university.id === uni.id) }))
   .filter((s) => s.courses.length > 0);
-
-const all = courses.map((c) => c.data);
+const byId = new Map(all.map((c) => [c.id, c]));
+const uniShort = new Map(universities.map((u) => [u.id, u.short]));
+const recent = (await additions()).slice(0, 6);
+const dateText = (d: string, opts: Intl.DateTimeFormatOptions) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { ...opts, timeZone: 'UTC' });
+const updated = dateText(new Date().toISOString().slice(0, 10), { month: 'long', day: 'numeric', year: 'numeric' });
 const editions = all.flatMap((c) => c.editions);
 const years = editions.map((e) => e.year);
 const stats = [
@@ -45,9 +37,35 @@ const topics = Object.entries(TOPIC_LABELS)
 const mainTopics = topics.filter((t) => t.n >= 4);
 const moreTopics = topics.filter((t) => t.n < 4);
 const withVideos = count((c) => c.editions.some((e) => e.video));
+
+// schema.org data for search engines: the list as an ItemList of free courses.
+const uniById = new Map(universities.map((u) => [u.id, u]));
+const structured = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Free ML Courses',
+  url: home,
+  numberOfItems: all.length,
+  itemListElement: all.map((c, i) => {
+    const u = uniById.get(c.university.id)!;
+    return {
+      '@type': 'ListItem', position: i + 1,
+      item: {
+        '@type': 'Course', name: heading(c), description: c.description, url: `${home}#${c.id}`,
+        ...(c.code && { courseCode: c.code }),
+        isAccessibleForFree: true,
+        educationalLevel: LEVEL_LABELS[c.level as keyof typeof LEVEL_LABELS],
+        about: c.topics.map((t) => TOPIC_LABELS[t as keyof typeof TOPIC_LABELS]),
+        provider: { '@type': 'CollegeOrUniversity', name: u.name, sameAs: u.website },
+      },
+    };
+  }),
+};
+const structuredJson = JSON.stringify(structured).replace(/</g, '\\u003c');
 ---
 
 <Base title="Free ML Courses from Top Universities" description={description}>
+  <script type="application/ld+json" slot="head" set:html={structuredJson} />
   <div class="container">
     <header class="header" id="top">
       <img class="site-logo" src={`${base}images/logo.svg`} alt="" width="72" height="72" />
@@ -110,6 +128,36 @@ const withVideos = count((c) => c.editions.some((e) => e.video));
         Links open in a new tab.
       </p>
 
+      <div class="intro-blocks" id="intro-blocks">
+        <section class="start-here" aria-labelledby="start-here-title">
+          <h2 id="start-here-title">Start here</h2>
+          <p class="start-here-lede">Short paths through the list, for when you are not sure where to begin.</p>
+          <div class="paths">
+            {paths.map((p) => (
+              <article class="path">
+                <h3>{p.title}</h3>
+                <p class="path-description">{p.description}</p>
+                <ol>
+                  {p.steps.map((step) => {
+                    const c = byId.get(step.course.id)!;
+                    return <li><a href={`#${c.id}`}><span class="path-course">{uniShort.get(c.university.id)} {heading(c)}</span></a><span class="path-note">{step.note}</span></li>;
+                  })}
+                </ol>
+              </article>
+            ))}
+          </div>
+        </section>
+        {recent.length > 0 && (
+          <section class="recent" aria-labelledby="recent-title">
+            <h2 id="recent-title">Recently added</h2>
+            <ul>
+              {recent.map((a) => <li><time datetime={a.date}>{dateText(a.date, { month: 'short', day: 'numeric' })}</time> <a href={`#${a.course}`}>{a.title}</a></li>)}
+            </ul>
+            <p class="recent-more"><a href={`${base}feed.xml`}>Follow new additions (Atom feed)</a></p>
+          </section>
+        )}
+      </div>
+
       {sections.map(({ uni, courses }) => (
         <section class="university-section" id={uni.id} aria-labelledby={`${uni.id}-name`}>
           <div class="university-header">
@@ -131,7 +179,8 @@ const withVideos = count((c) => c.editions.some((e) => e.video));
 
     <footer class="footer">
       <p>Know a free course that belongs here? <a href="https://github.com/kabartay/openunivcourses/issues/new?template=suggest-a-course.yml">Suggest it on GitHub</a>.</p>
-      <p class="footer-small">Course content belongs to its universities and lecturers; this page only links to it. · <a href="https://github.com/kabartay/openunivcourses">Source</a> · MIT License · <a href="#top">Back to top</a></p>
+      <p class="footer-small">Updated {updated}; links are checked weekly. · <a href={`${base}feed.xml`}>Atom feed</a> · <a href={`${base}courses.json`}>Data (JSON)</a> · <a href="#top">Back to top</a></p>
+      <p class="footer-small">Course content belongs to its universities and lecturers; this page only links to it. · <a href="https://github.com/kabartay/openunivcourses">Source</a> · MIT License</p>
     </footer>
   </div>
   <a href="#top" class="to-top" id="to-top" hidden><span aria-hidden="true">↑</span> Top</a>
@@ -150,6 +199,15 @@ const withVideos = count((c) => c.editions.some((e) => e.video));
     const chips = [...document.querySelectorAll<HTMLButtonElement>('.chip[data-filter]')];
     const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     const filters: Record<string, string> = {}; // level, topic, video: one value each
+    const intro = document.getElementById('intro-blocks') as HTMLElement;
+
+    // "New" badge for 60 days after a course's `added` date, worked out here so it does not
+    // depend on when the page was last built.
+    const NEW_FOR = 60 * 24 * 3600 * 1000;
+    for (const card of cards) {
+      const added = card.dataset.added && Date.parse(card.dataset.added);
+      if (added && Date.now() - added < NEW_FOR) card.classList.add('is-new');
+    }
 
     // Short terms ("rl", "ml") match whole words only, so "rl" does not match "real-world".
     const matcher = (term: string) => {
@@ -176,6 +234,7 @@ const withVideos = count((c) => c.editions.some((e) => e.video));
         shown += visible;
       }
       const active = tests.length > 0 || Object.keys(filters).length > 0;
+      intro.hidden = active; // "Start here" and "Recently added" step aside while searching
       empty.hidden = shown > 0;
       clearAll.hidden = !active;
       status.textContent = active ? `${shown} of ${cards.length} courses` : `${cards.length} courses`;

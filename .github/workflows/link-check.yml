@@ -2,6 +2,8 @@ name: Link check
 
 # Weekly check of every course link. Problems go into one issue titled "Broken course links",
 # which later runs update, and which is closed automatically once every link works again.
+# The same run writes a freshness report (scripts/check-stale.mjs) into one issue titled
+# "Course freshness report": possible new editions, and courses with no recent edition.
 on:
   schedule:
     - cron: '0 6 * * 1'   # Mondays 06:00 UTC
@@ -81,3 +83,26 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh issue close "${{ steps.existing.outputs.number }}" --repo "${{ github.repository }}" --comment "Every course link works again (run ${{ github.run_id }})."
+
+      # Reports only; nothing is added to the data without a person checking it.
+      - name: Write the freshness report
+        run: |
+          node scripts/check-stale.mjs ./freshness.md
+          { echo "Written by the weekly [link check](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}). Guesses only: check each page before adding it."; echo; cat freshness.md; } > freshness-report.md
+
+      - name: Find the open freshness issue
+        id: fresh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number=$(gh issue list --repo "${{ github.repository }}" --state open --author app/github-actions \
+            --json number,title --jq "map(select(.title == \"Course freshness report\")) | .[0].number // empty")
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+
+      - name: Open or update the freshness issue
+        uses: peter-evans/create-issue-from-file@fca9117c27cdc29c6c4db3b86c48e4115a786710 # v6.0.0
+        with:
+          title: Course freshness report
+          content-filepath: ./freshness-report.md
+          issue-number: ${{ steps.fresh.outputs.number }}
+          labels: freshness
