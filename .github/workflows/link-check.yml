@@ -32,7 +32,8 @@ jobs:
         run: npm ci
 
       # Course pages. 429 (rate limited) is tolerated; 403 is not, since a page moved behind
-      # a login answers 403.
+      # a login answers 403. The NYU home page answers 405 to CI runners (bot protection; it
+      # works in a browser), so that one address is skipped.
       - name: Check course pages
         id: lychee
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
@@ -41,6 +42,7 @@ jobs:
             --no-progress --max-concurrency 8 --timeout 30 --max-retries 2
             --accept 200..=299,429
             --exclude '^https://(www\.)?youtube\.com/'
+            --exclude '^https://www\.nyu\.edu/$'
             --user-agent "Mozilla/5.0 (compatible; openunivcourses-link-check)"
             src/data/courses.yaml src/data/universities.yaml
           output: ./lychee-report.md
@@ -65,8 +67,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          number=$(gh issue list --repo "${{ github.repository }}" --state open --author app/github-actions \
-            --json number,title --jq "map(select(.title == \"$TITLE\")) | .[0].number // empty")
+          # By exact title: `--author app/github-actions` matches nothing, which opened a new issue every week.
+          number=$(gh issue list --repo "${{ github.repository }}" --state open --search "in:title \"$TITLE\"" \
+            --json number,title --jq "map(select(.title == \"$TITLE\")) | sort_by(.number) | .[0].number // empty")
           echo "number=$number" >> "$GITHUB_OUTPUT"
 
       - name: Open or update the report issue
@@ -95,8 +98,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          number=$(gh issue list --repo "${{ github.repository }}" --state open --author app/github-actions \
-            --json number,title --jq "map(select(.title == \"Course freshness report\")) | .[0].number // empty")
+          number=$(gh issue list --repo "${{ github.repository }}" --state open --search 'in:title "Course freshness report"' \
+            --json number,title --jq "map(select(.title == \"Course freshness report\")) | sort_by(.number) | .[0].number // empty")
           echo "number=$number" >> "$GITHUB_OUTPUT"
 
       - name: Open or update the freshness issue
