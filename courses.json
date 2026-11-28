@@ -1,0 +1,3011 @@
+{
+ "schemaVersion": 1,
+ "generated": "2026-11-28T13:41:06.561Z",
+ "source": "https://kabartay.github.io/openunivcourses/",
+ "universities": [
+  {
+   "id": "mit",
+   "name": "Massachusetts Institute of Technology",
+   "short": "MIT",
+   "logo": "https://kabartay.github.io/openunivcourses/images/logos/mit.svg",
+   "website": "https://www.mit.edu"
+  },
+  {
+   "id": "stanford",
+   "name": "Stanford University",
+   "short": "Stanford",
+   "logo": "https://kabartay.github.io/openunivcourses/images/logos/stanford.png",
+   "website": "https://www.stanford.edu"
+  },
+  {
+   "id": "berkeley",
+   "name": "University of California, Berkeley",
+   "short": "UC Berkeley",
+   "logo": "https://kabartay.github.io/openunivcourses/images/logos/berkeley.png",
+   "website": "https://www.berkeley.edu"
+  },
+  {
+   "id": "cmu",
+   "name": "Carnegie Mellon University",
+   "short": "CMU",
+   "logo": "https://kabartay.github.io/openunivcourses/images/logos/cmu.png",
+   "website": "https://www.cmu.edu"
+  },
+  {
+   "id": "nyu",
+   "name": "New York University",
+   "short": "NYU",
+   "logo": "https://kabartay.github.io/openunivcourses/images/logos/nyu.png",
+   "website": "https://www.nyu.edu"
+  },
+  {
+   "id": "uchicago",
+   "name": "University of Chicago",
+   "short": "UChicago",
+   "logo": "https://kabartay.github.io/openunivcourses/images/logos/uchicago.jpg",
+   "website": "https://www.uchicago.edu"
+  },
+  {
+   "id": "caltech",
+   "name": "California Institute of Technology",
+   "short": "Caltech",
+   "logo": "https://kabartay.github.io/openunivcourses/images/logos/caltech.svg",
+   "website": "https://www.caltech.edu"
+  }
+ ],
+ "courses": [
+  {
+   "id": "mit-6-036",
+   "code": "6.036",
+   "aliases": [
+    "6.3900",
+    "6.390"
+   ],
+   "title": "Introduction to Machine Learning",
+   "description": "Core machine learning algorithms: supervised and unsupervised learning, regression, classification and clustering, with hands-on implementation.",
+   "topics": [
+    "machine-learning"
+   ],
+   "level": "intro",
+   "editions": [
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://tamarabroderick.com/ml.html",
+     "video": true
+    },
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/"
+    },
+    {
+     "year": 2019,
+     "url": "https://openlearninglibrary.mit.edu/courses/course-v1:MITx+6.036+1T2019/about"
+    }
+   ],
+   "university": "mit",
+   "url": "https://kabartay.github.io/openunivcourses/#mit-6-036"
+  },
+  {
+   "id": "mit-6-s191",
+   "code": "6.S191",
+   "title": "Introduction to Deep Learning",
+   "description": "MIT's intensive IAP bootcamp on deep learning, with lectures and software labs on vision, language, biology and generative AI.",
+   "topics": [
+    "deep-learning",
+    "generative-models",
+    "computer-vision"
+   ],
+   "level": "intro",
+   "editions": [
+    {
+     "year": 2026,
+     "url": "https://www.youtube.com/playlist?list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "url": "https://introtodeeplearning.com/2026/index.html"
+    },
+    {
+     "year": 2025,
+     "url": "https://introtodeeplearning.com/2025/index.html"
+    },
+    {
+     "year": 2024,
+     "url": "https://introtodeeplearning.com/2024/index.html"
+    },
+    {
+     "year": 2023,
+     "url": "https://introtodeeplearning.com/2023/index.html"
+    },
+    {
+     "year": 2022,
+     "url": "https://introtodeeplearning.com/2022/index.html"
+    },
+    {
+     "year": 2021,
+     "url": "https://introtodeeplearning.com/2021/index.html"
+    },
+    {
+     "year": 2020,
+     "url": "https://introtodeeplearning.com/2020/index.html"
+    },
+    {
+     "year": 2019,
+     "url": "https://introtodeeplearning.com/2019/index.html"
+    },
+    {
+     "year": 2018,
+     "url": "https://introtodeeplearning.com/2018/index.html"
+    },
+    {
+     "year": 2017,
+     "url": "https://introtodeeplearning.com/2017/index.html"
+    }
+   ],
+   "university": "mit",
+   "url": "https://kabartay.github.io/openunivcourses/#mit-6-s191"
+  },
+  {
+   "id": "mit-6-s087",
+   "code": "6.S087",
+   "title": "Foundation Models and Generative AI",
+   "description": "Non-technical IAP lecture series on foundation models and generative AI: self-supervised learning, LLMs, image generation and real-world uses.",
+   "topics": [
+    "generative-models",
+    "llms",
+    "ai-foundations"
+   ],
+   "level": "intro",
+   "editions": [
+    {
+     "year": 2024,
+     "url": "https://www.youtube.com/playlist?list=PLXV9Vh2jYcjbnv67sXNDJiO8MWLA3ZJKR",
+     "video": true
+    },
+    {
+     "year": 2023,
+     "url": "https://www.youtube.com/playlist?list=PLXV9Vh2jYcjZAHAuGmQWCc14F6Gs1o4Yt",
+     "video": true
+    },
+    {
+     "year": 2024,
+     "url": "https://ocw.mit.edu/courses/6-s087-foundation-models-and-generative-ai-january-iap-2024/"
+    }
+   ],
+   "university": "mit",
+   "url": "https://kabartay.github.io/openunivcourses/#mit-6-s087"
+  },
+  {
+   "id": "mit-6-874",
+   "code": "6.874",
+   "aliases": [
+    "6.8710"
+   ],
+   "title": "Deep Learning in the Life Sciences",
+   "description": "Introduces the foundations and state-of-the-art machine learning challenges in genomics and the life sciences more broadly.",
+   "topics": [
+    "biology",
+    "deep-learning"
+   ],
+   "level": "advanced",
+   "editions": [
+    {
+     "year": 2021,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLypiXJdtIca5sxV7aE3-PS9fYX3vUdIOX",
+     "video": true
+    },
+    {
+     "year": 2020,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLypiXJdtIca5ElZMWHl4HMeyle2AzUgVB",
+     "video": true
+    },
+    {
+     "year": 2021,
+     "url": "https://mit6874.github.io/"
+    }
+   ],
+   "university": "mit",
+   "url": "https://kabartay.github.io/openunivcourses/#mit-6-874"
+  },
+  {
+   "id": "mit-6-s192",
+   "code": "6.S192",
+   "title": "Deep Learning for Art, Aesthetics, and Creativity",
+   "description": "IAP lecture series on deep learning for art and creativity: generative models, diffusion, computational design and AI art, with guest talks.",
+   "topics": [
+    "creative-ai",
+    "generative-models"
+   ],
+   "level": "intro",
+   "editions": [
+    {
+     "year": 2021,
+     "url": "https://www.youtube.com/playlist?list=PLCpMvp7ftsnIbNwRnQJbDNRqO6qiN3EyH",
+     "video": true
+    },
+    {
+     "year": 2021,
+     "url": "https://ali-design.github.io/deepcreativity/"
+    }
+   ],
+   "university": "mit",
+   "url": "https://kabartay.github.io/openunivcourses/#mit-6-s192"
+  },
+  {
+   "id": "mit-lectures-on-deep-learning-robotics-and-ai-lex-fridman",
+   "title": "Lectures on Deep Learning, Robotics, and AI (Lex Fridman)",
+   "description": "Recorded MIT lectures (2017-2020) by Lex Fridman and guest speakers on deep learning, deep reinforcement learning, self-driving cars and AI.",
+   "topics": [
+    "deep-learning",
+    "reinforcement-learning",
+    "ai-foundations"
+   ],
+   "level": "intro",
+   "editions": [
+    {
+     "year": 2020,
+     "url": "https://deeplearning.mit.edu/"
+    }
+   ],
+   "university": "mit",
+   "url": "https://kabartay.github.io/openunivcourses/#mit-lectures-on-deep-learning-robotics-and-ai-lex-fridman"
+  },
+  {
+   "id": "mit-6-7960",
+   "code": "6.7960",
+   "title": "Deep Learning",
+   "description": "Deep learning theory and applications: architectures, geometry, invariances, backpropagation, generalization, vision, NLP and robotics.",
+   "topics": [
+    "deep-learning"
+   ],
+   "level": "advanced",
+   "added": "2026-10-18",
+   "editions": [
+    {
+     "year": 2024,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63URZnh5iqBzDTDYPUTQT-8",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "F",
+     "url": "https://deeplearning6-7960.github.io/"
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://deeplearning6-7960.github.io/2025/index.html"
+    },
+    {
+     "year": 2024,
+     "term": "F",
+     "url": "https://phillipi.github.io/6.7960/"
+    }
+   ],
+   "university": "mit",
+   "url": "https://kabartay.github.io/openunivcourses/#mit-6-7960"
+  },
+  {
+   "id": "mit-6-8300",
+   "code": "6.8300",
+   "aliases": [
+    "6.8301"
+   ],
+   "title": "Advances in Computer Vision",
+   "description": "Fundamental and advanced computer vision, from early to high-level vision, including machine learning and convolutional networks for vision.",
+   "topics": [
+    "computer-vision",
+    "deep-learning"
+   ],
+   "level": "advanced",
+   "added": "2026-10-18",
+   "editions": [
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://scenerepresentations.org/courses/2026/spring/advances-in-cv/"
+    },
+    {
+     "year": 2025,
+     "term": "S",
+     "url": "https://scenerepresentations.org/courses/2025/spring/advances-in-cv/"
+    },
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://advances-in-vision.github.io/"
+    }
+   ],
+   "university": "mit",
+   "url": "https://kabartay.github.io/openunivcourses/#mit-6-8300"
+  },
+  {
+   "id": "mit-6-864",
+   "code": "6.864",
+   "aliases": [
+    "6.806"
+   ],
+   "title": "Advanced Natural Language Processing",
+   "description": "Syntactic, semantic and discourse processing, with traditional and deep learning methods for extraction, translation, dialogue and summarization.",
+   "topics": [
+    "nlp"
+   ],
+   "level": "advanced",
+   "added": "2026-10-18",
+   "editions": [
+    {
+     "year": 2021,
+     "term": "S",
+     "url": "https://www.mit.edu/~jda/teaching/6.864/sp21/"
+    },
+    {
+     "year": 2020,
+     "term": "S",
+     "url": "https://www.mit.edu/~jda/teaching/6.864/sp20/"
+    },
+    {
+     "year": 2005,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/pages/syllabus/"
+    }
+   ],
+   "university": "mit",
+   "url": "https://kabartay.github.io/openunivcourses/#mit-6-864"
+  },
+  {
+   "id": "mit-9-520",
+   "code": "9.520",
+   "aliases": [
+    "6.7910",
+    "6.860"
+   ],
+   "title": "Statistical Learning Theory and Applications",
+   "description": "Graduate statistical learning theory: regularization and kernel methods through the theory of deep networks, approximation and optimization.",
+   "topics": [
+    "learning-theory",
+    "math-for-ml",
+    "machine-learning"
+   ],
+   "level": "advanced",
+   "editions": [
+    {
+     "year": 2019,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLyGKBDfnk-iB4Xz_EAJNEgGF5I-6OzRNI",
+     "video": true
+    },
+    {
+     "year": 2017,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLyGKBDfnk-iCXhuP9W-BQ9q2RkEIA5I5f",
+     "video": true
+    },
+    {
+     "year": 2015,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLyGKBDfnk-iDj3FBd0Avr_dLbrU8VG73O",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "F",
+     "url": "https://poggio-lab.mit.edu/9-520"
+    },
+    {
+     "year": 2019,
+     "term": "F",
+     "url": "https://www.mit.edu/~9.520/fall19/"
+    },
+    {
+     "year": 2018,
+     "term": "F",
+     "url": "https://www.mit.edu/~9.520/fall18/"
+    },
+    {
+     "year": 2017,
+     "term": "F",
+     "url": "https://www.mit.edu/~9.520/fall17/"
+    },
+    {
+     "year": 2016,
+     "term": "F",
+     "url": "https://www.mit.edu/~9.520/fall16/"
+    }
+   ],
+   "university": "mit",
+   "url": "https://kabartay.github.io/openunivcourses/#mit-9-520"
+  },
+  {
+   "id": "mit-6-8701",
+   "code": "6.8701",
+   "aliases": [
+    "6.8700",
+    "6.047",
+    "6.878"
+   ],
+   "title": "Machine Learning for Computational Biology",
+   "description": "Foundations and frontiers of machine learning, statistical, and algorithmic techniques for understanding the human genome.",
+   "topics": [
+    "biology",
+    "machine-learning",
+    "probabilistic-models"
+   ],
+   "level": "intermediate",
+   "editions": [
+    {
+     "year": 2024,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLypiXJdtIca4gtioEPLIExlAKvu64z7rc",
+     "video": true
+    },
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLypiXJdtIca6dEYlNoZJwBaz__CdsaoKJ",
+     "video": true
+    },
+    {
+     "year": 2019,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLypiXJdtIca6U5uQOCHjP9Op3gpa177fK",
+     "video": true
+    },
+    {
+     "year": 2018,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLypiXJdtIca6GBQwDTo4bIEDV8F4RcAgt",
+     "video": true
+    },
+    {
+     "year": 2015,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/"
+    }
+   ],
+   "university": "mit",
+   "url": "https://kabartay.github.io/openunivcourses/#mit-6-8701"
+  },
+  {
+   "id": "mit-6-7930",
+   "code": "6.7930",
+   "aliases": [
+    "HST.956",
+    "6.S897"
+   ],
+   "title": "Machine Learning for Healthcare",
+   "description": "Applied machine learning in healthcare, covering clinical prediction, medical imaging analysis, and data challenges with real-world case studies.",
+   "topics": [
+    "healthcare",
+    "machine-learning"
+   ],
+   "level": "advanced",
+   "editions": [
+    {
+     "year": 2019,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP60B0PQXVQyGNdCyCTDU1Q5j",
+     "video": true
+    },
+    {
+     "year": 2025,
+     "term": "S",
+     "url": "https://mlhcmit.github.io/"
+    },
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://mlhcmit.github.io/2024/"
+    },
+    {
+     "year": 2023,
+     "term": "S",
+     "url": "https://mlhcmit.github.io/2023/"
+    },
+    {
+     "year": 2022,
+     "term": "S",
+     "url": "https://mlhcmit.github.io/2022/"
+    },
+    {
+     "year": 2021,
+     "term": "S",
+     "url": "https://mlhcmit.github.io/2021/"
+    },
+    {
+     "year": 2020,
+     "term": "S",
+     "url": "https://mlhcmit.github.io/2020/"
+    },
+    {
+     "year": 2019,
+     "term": "S",
+     "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/"
+    }
+   ],
+   "university": "mit",
+   "url": "https://kabartay.github.io/openunivcourses/#mit-6-7930"
+  },
+  {
+   "id": "mit-6-7920",
+   "code": "6.7920",
+   "aliases": [
+    "6.7950"
+   ],
+   "title": "Reinforcement Learning",
+   "description": "Mathematical foundations of reinforcement learning: MDPs, dynamic programming, Q-learning, bandits and stochastic approximation.",
+   "topics": [
+    "reinforcement-learning",
+    "math-for-ml"
+   ],
+   "level": "advanced",
+   "added": "2026-10-18",
+   "editions": [
+    {
+     "year": 2026,
+     "term": "F",
+     "url": "https://web.mit.edu/6.7920/www/index.html"
+    },
+    {
+     "year": 2022,
+     "term": "F",
+     "url": "https://web.mit.edu/6.7950/www/"
+    }
+   ],
+   "university": "mit",
+   "url": "https://kabartay.github.io/openunivcourses/#mit-6-7920"
+  },
+  {
+   "id": "mit-6-s980",
+   "code": "6.S980",
+   "title": "Machine Learning for Inverse Graphics",
+   "description": "Covers fundamental and advanced techniques in this field at the intersection of computer vision, computer graphics, and geometric deep learning.",
+   "topics": [
+    "computer-vision",
+    "deep-learning"
+   ],
+   "level": "advanced",
+   "added": "2026-10-18",
+   "editions": [
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://scenerepresentations.org/courses/2023/fall/inverse-graphics/"
+    },
+    {
+     "year": 2022,
+     "term": "F",
+     "url": "https://scenerepresentations.org/courses/2022/fall/inverse-graphics/"
+    }
+   ],
+   "university": "mit",
+   "url": "https://kabartay.github.io/openunivcourses/#mit-6-s980"
+  },
+  {
+   "id": "mit-6-7810",
+   "code": "6.7810",
+   "aliases": [
+    "6.438"
+   ],
+   "title": "Algorithms for Inference",
+   "description": "Statistical inference with probabilistic graphical models, a foundation for machine learning, signal processing, AI, computer vision and control.",
+   "topics": [
+    "probabilistic-models",
+    "math-for-ml"
+   ],
+   "level": "advanced",
+   "added": "2026-10-18",
+   "editions": [
+    {
+     "year": 2014,
+     "term": "F",
+     "url": "https://ocw.mit.edu/courses/6-438-algorithms-for-inference-fall-2014/pages/syllabus/"
+    }
+   ],
+   "university": "mit",
+   "url": "https://kabartay.github.io/openunivcourses/#mit-6-7810"
+  },
+  {
+   "id": "stanford-cs229",
+   "code": "CS229",
+   "title": "Machine Learning",
+   "description": "Broad introduction to machine learning: supervised and unsupervised learning, learning theory, practical advice and reinforcement learning.",
+   "topics": [
+    "machine-learning",
+    "learning-theory"
+   ],
+   "level": "intermediate",
+   "editions": [
+    {
+     "year": 2019,
+     "term": "U",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rNH7qL6-efu_q2_bPuy0adh",
+     "video": true
+    },
+    {
+     "year": 2018,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "U",
+     "url": "https://cs229.stanford.edu/"
+    },
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://cs229.stanford.edu/index.html-spr26"
+    },
+    {
+     "year": 2026,
+     "term": "W",
+     "url": "https://cs229.stanford.edu/index.html-win26"
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://cs229.stanford.edu/index.html-fall25"
+    },
+    {
+     "year": 2025,
+     "term": "U",
+     "url": "https://cs229.stanford.edu/index.html-summer25"
+    },
+    {
+     "year": 2025,
+     "term": "W",
+     "url": "https://cs229.stanford.edu/w24-index.html"
+    },
+    {
+     "year": 2024,
+     "term": "F",
+     "url": "https://cs229.stanford.edu/index.html.fall24_prev"
+    },
+    {
+     "year": 2024,
+     "term": "U",
+     "url": "https://cs229.stanford.edu/index.html-backup-summer24"
+    },
+    {
+     "year": 2024,
+     "term": "W",
+     "url": "https://cs229.stanford.edu/index.html_winter_2024_backup"
+    },
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://cs229.stanford.edu/index.html-backup-fall23"
+    },
+    {
+     "year": 2023,
+     "term": "U",
+     "url": "https://cs229.stanford.edu/index.html-backup-summer23"
+    },
+    {
+     "year": 2023,
+     "term": "S",
+     "url": "https://cs229.stanford.edu/2023_index.html"
+    },
+    {
+     "year": 2022,
+     "term": "F",
+     "url": "https://cs229.stanford.edu/syllabus-fall2022.html"
+    },
+    {
+     "year": 2022,
+     "term": "U",
+     "url": "https://cs229.stanford.edu/index-sum22.html"
+    },
+    {
+     "year": 2022,
+     "term": "S",
+     "url": "https://cs229.stanford.edu/syllabus-spring2022.html"
+    },
+    {
+     "year": 2021,
+     "term": "F",
+     "url": "https://cs229.stanford.edu/syllabus-fall2021.html"
+    },
+    {
+     "year": 2021,
+     "term": "S",
+     "url": "https://cs229.stanford.edu/syllabus-spring2021.html"
+    },
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://cs229.stanford.edu/syllabus-fall2020.html"
+    },
+    {
+     "year": 2019,
+     "term": "U",
+     "url": "https://cs229.stanford.edu/syllabus-summer2019.html"
+    },
+    {
+     "year": 2018,
+     "term": "F",
+     "url": "https://cs229.stanford.edu/syllabus-autumn2018.html"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs229"
+  },
+  {
+   "id": "stanford-cs230",
+   "code": "CS230",
+   "title": "Deep Learning",
+   "description": "Practical deep learning course covering neural networks, CNNs, RNNs, LSTM, Adam, Dropout, and deep learning project methodology.",
+   "topics": [
+    "deep-learning"
+   ],
+   "level": "intro",
+   "editions": [
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X",
+     "video": true
+    },
+    {
+     "year": 2018,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOABXSygHTsbvUz4G_YQhOb",
+     "video": true
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://cs230.stanford.edu/"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs230"
+  },
+  {
+   "id": "stanford-cs231n",
+   "code": "CS231n",
+   "title": "Deep Learning for Computer Vision",
+   "description": "Deep learning for computer vision: CNNs, classification, detection and segmentation, and in recent years transformers and generative models.",
+   "topics": [
+    "computer-vision",
+    "deep-learning"
+   ],
+   "level": "intermediate",
+   "editions": [
+    {
+     "year": 2025,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOmsNzYBMe0gJY2XS8AQg16",
+     "video": true
+    },
+    {
+     "year": 2017,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://cs231n.stanford.edu/2026/"
+    },
+    {
+     "year": 2025,
+     "term": "S",
+     "url": "https://cs231n.stanford.edu/2025/"
+    },
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://cs231n.stanford.edu/2024"
+    },
+    {
+     "year": 2023,
+     "term": "S",
+     "url": "https://cs231n.stanford.edu/2023"
+    },
+    {
+     "year": 2022,
+     "term": "S",
+     "url": "https://cs231n.stanford.edu/2022"
+    },
+    {
+     "year": 2021,
+     "term": "S",
+     "url": "https://cs231n.stanford.edu/2021"
+    },
+    {
+     "year": 2020,
+     "term": "S",
+     "url": "https://cs231n.stanford.edu/2020"
+    },
+    {
+     "year": 2019,
+     "term": "S",
+     "url": "https://cs231n.stanford.edu/2019"
+    },
+    {
+     "year": 2018,
+     "term": "S",
+     "url": "https://cs231n.stanford.edu/2018"
+    },
+    {
+     "year": 2017,
+     "term": "S",
+     "url": "https://cs231n.stanford.edu/2017"
+    },
+    {
+     "year": 2016,
+     "term": "W",
+     "url": "https://cs231n.stanford.edu/2016"
+    },
+    {
+     "year": 2015,
+     "term": "W",
+     "url": "https://cs231n.stanford.edu/2015"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs231n"
+  },
+  {
+   "id": "stanford-cs221",
+   "code": "CS221",
+   "title": "Artificial Intelligence: Principles and Techniques",
+   "description": "Foundations of AI systems: machine learning, search, Markov decision processes, games, constraint satisfaction and logic.",
+   "topics": [
+    "ai-foundations",
+    "machine-learning"
+   ],
+   "level": "intro",
+   "editions": [
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMeDqwS1yFl3j3sR_-MQNEN",
+     "video": true
+    },
+    {
+     "year": 2021,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOca_Ovz1DvdtWuz8BfSWL2",
+     "video": true
+    },
+    {
+     "year": 2019,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rO1NB9TD4iUZ3qghGEGtqNX",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "F",
+     "url": "https://stanford-cs221.github.io/autumn2026/"
+    },
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://stanford-cs221.github.io/spring2026/"
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://stanford-cs221.github.io/autumn2025/"
+    },
+    {
+     "year": 2025,
+     "term": "S",
+     "url": "https://stanford-cs221.github.io/spring2025/"
+    },
+    {
+     "year": 2024,
+     "term": "F",
+     "url": "https://stanford-cs221.github.io/autumn2024/"
+    },
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://stanford-cs221.github.io/spring2024/"
+    },
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://stanford-cs221.github.io/autumn2023/"
+    },
+    {
+     "year": 2023,
+     "term": "S",
+     "url": "https://stanford-cs221.github.io/spring2023/"
+    },
+    {
+     "year": 2022,
+     "term": "F",
+     "url": "https://stanford-cs221.github.io/autumn2022/"
+    },
+    {
+     "year": 2022,
+     "term": "S",
+     "url": "https://stanford-cs221.github.io/spring2022/"
+    },
+    {
+     "year": 2021,
+     "term": "F",
+     "url": "https://stanford-cs221.github.io/autumn2021/"
+    },
+    {
+     "year": 2021,
+     "term": "S",
+     "url": "https://stanford-cs221.github.io/spring2021/"
+    },
+    {
+     "year": 2021,
+     "term": "W",
+     "url": "https://stanford-cs221.github.io/winter2021/"
+    },
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://stanford-cs221.github.io/autumn2020/"
+    },
+    {
+     "year": 2020,
+     "term": "S",
+     "url": "https://stanford-cs221.github.io/spring2020/"
+    },
+    {
+     "year": 2019,
+     "term": "F",
+     "url": "https://stanford-cs221.github.io/autumn2019/"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs221"
+  },
+  {
+   "id": "stanford-cs224n",
+   "code": "CS224n",
+   "title": "Natural Language Processing with Deep Learning",
+   "description": "Modern NLP techniques using deep learning, including word embeddings, RNNs, Transformers, and large language models.",
+   "topics": [
+    "nlp",
+    "deep-learning",
+    "llms"
+   ],
+   "level": "intermediate",
+   "editions": [
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOaMFbaqxPDoLWjDaRAdP9D",
+     "video": true
+    },
+    {
+     "year": 2023,
+     "term": "W",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMFqRtEuo6SGjY4XbRIVRd4",
+     "video": true
+    },
+    {
+     "year": 2021,
+     "term": "W",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOSH4v6133s9LFPRHjEmbmJ",
+     "video": true
+    },
+    {
+     "year": 2019,
+     "term": "W",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOhcuXMZkNm7j3fVwBBY42z",
+     "video": true
+    },
+    {
+     "year": 2017,
+     "term": "W",
+     "url": "https://www.youtube.com/playlist?list=PL3FW7Lu3i5Jsnh1rnUwq_TcylNr7EkRe6",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1264/"
+    },
+    {
+     "year": 2025,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1254/"
+    },
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/"
+    },
+    {
+     "year": 2024,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1244/"
+    },
+    {
+     "year": 2023,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1234/"
+    },
+    {
+     "year": 2022,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1224/"
+    },
+    {
+     "year": 2021,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1214/"
+    },
+    {
+     "year": 2020,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1204/"
+    },
+    {
+     "year": 2019,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1194/"
+    },
+    {
+     "year": 2018,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1184/"
+    },
+    {
+     "year": 2017,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1174/"
+    },
+    {
+     "year": 2015,
+     "term": "F",
+     "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1162/"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs224n"
+  },
+  {
+   "id": "stanford-cs234",
+   "code": "CS234",
+   "title": "Reinforcement Learning",
+   "description": "Reinforcement learning: Markov decision processes, Q-learning with function approximation, policy gradients, exploration and offline RL.",
+   "topics": [
+    "reinforcement-learning"
+   ],
+   "level": "intermediate",
+   "editions": [
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rN4wG6Nk6sNpTEbuOSosZdX",
+     "video": true
+    },
+    {
+     "year": 2019,
+     "term": "W",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOSOPzutgyCTapiGlY2Nd8u",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs234/cs234.1264/"
+    },
+    {
+     "year": 2025,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs234/cs234.1254/"
+    },
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://web.stanford.edu/class/cs234/CS234Spr2024/index.html"
+    },
+    {
+     "year": 2023,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs234/cs234.1234/"
+    },
+    {
+     "year": 2021,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs234/cs234.1214/"
+    },
+    {
+     "year": 2020,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs234/cs234.1204/"
+    },
+    {
+     "year": 2019,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs234/cs234.1194/"
+    },
+    {
+     "year": 2018,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs234"
+  },
+  {
+   "id": "stanford-cs336",
+   "code": "CS336",
+   "title": "Language Modeling from Scratch",
+   "description": "Build a language model end to end: data, tokenization, the transformer, training, scaling laws, evaluation and alignment.",
+   "topics": [
+    "llms",
+    "nlp",
+    "deep-learning"
+   ],
+   "level": "advanced",
+   "editions": [
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+     "video": true
+    },
+    {
+     "year": 2025,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOY23Y0BoGoBGgQ1zmU_MT_",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://cs336.stanford.edu/"
+    },
+    {
+     "year": 2025,
+     "term": "S",
+     "url": "https://cs336.stanford.edu/spring2025/"
+    },
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://cs336.stanford.edu/spring2024/index.html"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs336"
+  },
+  {
+   "id": "stanford-cs324",
+   "code": "CS324",
+   "title": "Large Language Models",
+   "description": "Presents fundamentals about the modeling, theory, ethics, systems aspects and advances of LLMs.",
+   "topics": [
+    "llms",
+    "nlp"
+   ],
+   "level": "advanced",
+   "added": "2026-10-18",
+   "editions": [
+    {
+     "year": 2023,
+     "term": "W",
+     "url": "https://stanford-cs324.github.io/winter2023/"
+    },
+    {
+     "year": 2022,
+     "term": "W",
+     "url": "https://stanford-cs324.github.io/winter2022/"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs324"
+  },
+  {
+   "id": "stanford-cs25",
+   "code": "CS25",
+   "title": "Transformers United",
+   "description": "Presents latest breakthroughs in AI, from large language models like GPT to applications in art, biology, and robotics.",
+   "topics": [
+    "llms",
+    "deep-learning"
+   ],
+   "level": "intermediate",
+   "added": "2026-10-18",
+   "editions": [
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://web.stanford.edu/class/cs25/"
+    },
+    {
+     "year": 2025,
+     "term": "S",
+     "url": "https://web.stanford.edu/class/cs25/past/cs25-v5/"
+    },
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://web.stanford.edu/class/cs25/past/cs25-v4/"
+    },
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://web.stanford.edu/class/cs25/past/cs25-v3/"
+    },
+    {
+     "year": 2023,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/cs25/past/cs25-v2/"
+    },
+    {
+     "year": 2021,
+     "term": "F",
+     "url": "https://web.stanford.edu/class/cs25/past/cs25-v1/"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs25"
+  },
+  {
+   "id": "stanford-cs236",
+   "code": "CS236",
+   "title": "Deep Generative Models",
+   "description": "Probabilistic foundations of deep generative models: VAEs, GANs, autoregressive, normalizing-flow, energy-based and diffusion models.",
+   "topics": [
+    "generative-models",
+    "deep-learning",
+    "probabilistic-models"
+   ],
+   "level": "advanced",
+   "editions": [
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rPOWA-omMM6STXaWW4FvJT8",
+     "video": true
+    },
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://deepgenerativemodels.github.io/"
+    },
+    {
+     "year": 2021,
+     "term": "F",
+     "url": "https://deepgenerativemodels.github.io/2021/"
+    },
+    {
+     "year": 2019,
+     "term": "F",
+     "url": "https://deepgenerativemodels.github.io/2019/"
+    },
+    {
+     "year": 2018,
+     "term": "F",
+     "url": "https://deepgenerativemodels.github.io/2018/"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs236"
+  },
+  {
+   "id": "stanford-cs329s",
+   "code": "CS329S",
+   "title": "Machine Learning Systems Design",
+   "description": "Provides an iterative framework for developing real-world machine learning systems that are deployable, reliable, and scalable.",
+   "topics": [
+    "mlops",
+    "machine-learning"
+   ],
+   "level": "intermediate",
+   "added": "2026-10-18",
+   "editions": [
+    {
+     "year": 2022,
+     "term": "W",
+     "url": "https://stanford-cs329s.github.io/"
+    },
+    {
+     "year": 2021,
+     "term": "W",
+     "url": "https://stanford-cs329s.github.io/2021/"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs329s"
+  },
+  {
+   "id": "stanford-cs224g",
+   "code": "CS224G",
+   "title": "Building Generative AI Applications",
+   "description": "Project-based course on building production-ready AI applications: reasoning models, agentic workflows and responsible AI development.",
+   "topics": [
+    "llms",
+    "generative-models"
+   ],
+   "level": "intermediate",
+   "added": "2026-10-18",
+   "editions": [
+    {
+     "year": 2026,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/cs224g/"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs224g"
+  },
+  {
+   "id": "stanford-cs149",
+   "code": "CS149",
+   "title": "Parallel Computing",
+   "description": "Provides a deep understanding of the fundamental principles and engineering trade-offs involved in designing modern parallel computing systems.",
+   "topics": [
+    "programming"
+   ],
+   "level": "intermediate",
+   "added": "2026-10-18",
+   "editions": [
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMp7MTFr4hQsDEcX7Bx6Odp",
+     "video": true
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25"
+    },
+    {
+     "year": 2024,
+     "term": "F",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall24"
+    },
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall23"
+    },
+    {
+     "year": 2022,
+     "term": "F",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall22"
+    },
+    {
+     "year": 2021,
+     "term": "F",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall21"
+    },
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall20"
+    },
+    {
+     "year": 2019,
+     "term": "F",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall19/"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs149"
+  },
+  {
+   "id": "stanford-cs107",
+   "code": "CS107",
+   "title": "Computer Organization and Systems",
+   "description": "Programming in C and machine-level code: data representation, compilation, optimization, computer arithmetic, memory, debugging and performance.",
+   "topics": [
+    "programming"
+   ],
+   "level": "intro",
+   "added": "2026-10-18",
+   "editions": [
+    {
+     "year": 2026,
+     "term": "F",
+     "url": "https://web.stanford.edu/class/cs107/"
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1262/"
+    },
+    {
+     "year": 2024,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1244/"
+    },
+    {
+     "year": 2023,
+     "term": "S",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1236/"
+    },
+    {
+     "year": 2022,
+     "term": "W",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1224/"
+    },
+    {
+     "year": 2021,
+     "term": "F",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1222/"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs107"
+  },
+  {
+   "id": "stanford-cs228",
+   "code": "CS228",
+   "title": "Probabilistic Graphical Models",
+   "description": "Probabilistic graphical models for representing complex domains with probability distributions, with applications in ML, vision, NLP and biology.",
+   "topics": [
+    "probabilistic-models",
+    "machine-learning"
+   ],
+   "level": "advanced",
+   "editions": [
+    {
+     "year": 2023,
+     "term": "W",
+     "url": "https://ermongroup.github.io/cs228/"
+    },
+    {
+     "year": 2017,
+     "term": "W",
+     "url": "https://cs.stanford.edu/~ermon/cs228/index.html"
+    }
+   ],
+   "university": "stanford",
+   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs228"
+  },
+  {
+   "id": "berkeley-cs-194-080",
+   "code": "CS 194-080",
+   "aliases": [
+    "CSEP 590C"
+   ],
+   "title": "Full Stack Deep Learning",
+   "description": "Full Stack Deep Learning as taught at Berkeley in Spring 2021: data, infrastructure, troubleshooting, deployment and monitoring of ML.",
+   "topics": [
+    "mlops",
+    "deep-learning"
+   ],
+   "level": "intermediate",
+   "editions": [
+    {
+     "year": 2021,
+     "term": "S",
+     "url": "https://fullstackdeeplearning.com/spring2021/"
+    }
+   ],
+   "university": "berkeley",
+   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-194-080"
+  },
+  {
+   "id": "berkeley-cs-294-158",
+   "code": "CS 294-158",
+   "title": "Deep Unsupervised Learning",
+   "description": "Graduate course on deep generative models and self-supervised learning: autoregressive models, flows, VAEs, GANs and diffusion.",
+   "topics": [
+    "generative-models",
+    "deep-learning"
+   ],
+   "level": "advanced",
+   "editions": [
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLwRJQ4m4UJjPIvv4kgBkvu_uygrV3ut_U",
+     "video": true
+    },
+    {
+     "year": 2020,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLwRJQ4m4UJjPiJP3691u-qWwPGVKzSlNP",
+     "video": true
+    },
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://sites.google.com/view/berkeley-cs294-158-sp24/home/"
+    },
+    {
+     "year": 2020,
+     "term": "S",
+     "url": "https://sites.google.com/view/berkeley-cs294-158-sp20/home"
+    },
+    {
+     "year": 2019,
+     "term": "S",
+     "url": "https://sites.google.com/view/berkeley-cs294-158-sp19/home"
+    }
+   ],
+   "university": "berkeley",
+   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-294-158"
+  },
+  {
+   "id": "berkeley-cs-288",
+   "code": "CS 288",
+   "title": "Natural Language Processing",
+   "description": "Graduate NLP course: language modeling, word representations, sequence models, transformers and large language models.",
+   "topics": [
+    "nlp",
+    "llms"
+   ],
+   "level": "advanced",
+   "editions": [
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLnocShPlK-Fv9YZIX7qdOyc2GJqnT3D-8",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://cal-cs288.github.io/sp26/"
+    },
+    {
+     "year": 2024,
+     "term": "F",
+     "url": "https://cal-cs288.github.io/fa24/"
+    },
+    {
+     "year": 2023,
+     "term": "S",
+     "url": "https://cal-cs288.github.io/sp23/"
+    },
+    {
+     "year": 2022,
+     "term": "S",
+     "url": "https://cal-cs288.github.io/sp22/"
+    },
+    {
+     "year": 2021,
+     "term": "S",
+     "url": "https://cal-cs288.github.io/sp21/"
+    },
+    {
+     "year": 2020,
+     "term": "S",
+     "url": "https://cal-cs288.github.io/sp20/"
+    }
+   ],
+   "university": "berkeley",
+   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-288"
+  },
+  {
+   "id": "berkeley-cs-188",
+   "code": "CS 188",
+   "title": "Introduction to Artificial Intelligence",
+   "description": "Introduction to AI: search, constraint satisfaction, games, MDPs, reinforcement learning, Bayesian networks, HMMs and basic machine learning.",
+   "topics": [
+    "ai-foundations",
+    "machine-learning",
+    "reinforcement-learning"
+   ],
+   "level": "intro",
+   "editions": [
+    {
+     "year": 2026,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLDdJTMNkoQko",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLp8QV47qJEg5tSxKiwcZt4LVwN_ek2Kxy",
+     "video": true
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLp8QV47qJEg614q1L8avhmWQPyIR5QOWq",
+     "video": true
+    },
+    {
+     "year": 2025,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLp8QV47qJEg4fg0UAZzU2FeuZrs6XMjkK",
+     "video": true
+    },
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLp8QV47qJEg67UTShQ4er4RYQ3rOeDKxv",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "F",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/"
+    },
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/sp26/"
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/fa25/"
+    },
+    {
+     "year": 2025,
+     "term": "S",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/sp25/"
+    },
+    {
+     "year": 2024,
+     "term": "F",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/fa24/"
+    },
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/sp24/"
+    },
+    {
+     "year": 2023,
+     "term": "S",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/sp23/"
+    },
+    {
+     "year": 2022,
+     "term": "F",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/fa22/"
+    }
+   ],
+   "university": "berkeley",
+   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-188"
+  },
+  {
+   "id": "berkeley-cs-189",
+   "code": "CS 189",
+   "aliases": [
+    "CS 289A"
+   ],
+   "title": "Introduction to Machine Learning",
+   "description": "Theoretical foundations, algorithms, and applications of machine learning, combining mathematical rigor with practical experience.",
+   "topics": [
+    "machine-learning",
+    "math-for-ml"
+   ],
+   "level": "intermediate",
+   "editions": [
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PL6O6e8d4U_lZZ-bEWiny3TZh18Wv4iCMz",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "F",
+     "url": "https://eecs189.org/fa26/"
+    },
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://eecs189.org/sp26/"
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://eecs189.org/fa25/"
+    },
+    {
+     "year": 2025,
+     "term": "S",
+     "url": "https://people.eecs.berkeley.edu/~jrs/189s25/"
+    },
+    {
+     "year": 2024,
+     "url": "https://people.eecs.berkeley.edu/~jrs/189s24/"
+    },
+    {
+     "year": 2023,
+     "url": "https://people.eecs.berkeley.edu/~jrs/189s23/"
+    },
+    {
+     "year": 2022,
+     "url": "https://people.eecs.berkeley.edu/~jrs/189s22/"
+    },
+    {
+     "year": 2021,
+     "url": "https://people.eecs.berkeley.edu/~jrs/189s21/"
+    },
+    {
+     "year": 2020,
+     "url": "https://people.eecs.berkeley.edu/~jrs/189s20/"
+    },
+    {
+     "year": 2019,
+     "url": "https://people.eecs.berkeley.edu/~jrs/189s19/"
+    },
+    {
+     "year": 2018,
+     "term": "S",
+     "url": "https://eecs189.org/sp18/"
+    },
+    {
+     "year": 2017,
+     "url": "https://people.eecs.berkeley.edu/~jrs/189s17/"
+    }
+   ],
+   "university": "berkeley",
+   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-189"
+  },
+  {
+   "id": "berkeley-cs-285",
+   "code": "CS 285",
+   "aliases": [
+    "CS 185",
+    "CS 294-112"
+   ],
+   "title": "Deep Reinforcement Learning",
+   "description": "Deep reinforcement learning: imitation learning, policy gradients, actor-critic and value-based methods, model-based RL and offline RL.",
+   "topics": [
+    "reinforcement-learning",
+    "deep-learning"
+   ],
+   "level": "advanced",
+   "editions": [
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PL_iWQOsE6TfVYGEGiAOMaOzzv41Jfm_Ps",
+     "video": true
+    },
+    {
+     "year": 2022,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PL_iWQOsE6TfX7MaC6C3HcdOf1g337dlC9",
+     "video": true
+    },
+    {
+     "year": 2021,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PL_iWQOsE6TfXxKgI1GgyV1B_Xa0DxE5eH",
+     "video": true
+    },
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PL_iWQOsE6TfURIIhCrlt-wj9ByIVpbfGc",
+     "video": true
+    },
+    {
+     "year": 2019,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLkFD6_40KJIwhWJpGazJ9VSj9CFMkb79A",
+     "video": true
+    },
+    {
+     "year": 2018,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLkFD6_40KJIxJMR-j5A1mkxK26gh_qg37",
+     "video": true
+    },
+    {
+     "year": 2017,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLkFD6_40KJIwTmSbCv9OVJB3YaO4sFwkX",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse/"
+    },
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse-fa23/"
+    },
+    {
+     "year": 2022,
+     "term": "F",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse-fa22/"
+    },
+    {
+     "year": 2021,
+     "term": "F",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse-fa21/"
+    },
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse-fa20/"
+    },
+    {
+     "year": 2019,
+     "term": "F",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse-fa19/"
+    }
+   ],
+   "university": "berkeley",
+   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-285"
+  },
+  {
+   "id": "berkeley-data-c8",
+   "code": "DATA C8",
+   "aliases": [
+    "CS C8",
+    "STAT C8"
+   ],
+   "title": "Foundations of Data Science",
+   "description": "Foundational course that combines concepts of inferential thinking, computational thinking, and topics of real-world relevance.",
+   "topics": [
+    "data-science",
+    "programming"
+   ],
+   "level": "intro",
+   "editions": [
+    {
+     "year": 2026,
+     "term": "F",
+     "url": "https://www.data8.org/fa26/"
+    },
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://www.data8.org/sp26/"
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://www.data8.org/fa25/"
+    },
+    {
+     "year": 2025,
+     "term": "S",
+     "url": "https://www.data8.org/sp25/"
+    },
+    {
+     "year": 2024,
+     "term": "F",
+     "url": "https://www.data8.org/fa24/"
+    },
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://www.data8.org/sp24/"
+    },
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://www.data8.org/fa23/"
+    },
+    {
+     "year": 2023,
+     "term": "S",
+     "url": "https://www.data8.org/sp23/"
+    },
+    {
+     "year": 2022,
+     "term": "F",
+     "url": "https://www.data8.org/fa22/"
+    },
+    {
+     "year": 2022,
+     "term": "S",
+     "url": "https://www.data8.org/sp22/"
+    },
+    {
+     "year": 2021,
+     "term": "F",
+     "url": "https://www.data8.org/fa21/"
+    },
+    {
+     "year": 2021,
+     "term": "S",
+     "url": "https://www.data8.org/sp21/"
+    },
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://www.data8.org/fa20/"
+    },
+    {
+     "year": 2020,
+     "term": "S",
+     "url": "https://www.data8.org/sp20/"
+    },
+    {
+     "year": 2019,
+     "term": "F",
+     "url": "https://www.data8.org/fa19/"
+    },
+    {
+     "year": 2019,
+     "term": "S",
+     "url": "https://www.data8.org/sp19/"
+    },
+    {
+     "year": 2018,
+     "term": "F",
+     "url": "https://www.data8.org/fa18/"
+    },
+    {
+     "year": 2018,
+     "term": "S",
+     "url": "https://www.data8.org/sp18/"
+    }
+   ],
+   "university": "berkeley",
+   "url": "https://kabartay.github.io/openunivcourses/#berkeley-data-c8"
+  },
+  {
+   "id": "berkeley-cs-61a",
+   "code": "CS 61A",
+   "title": "Structure & Interpretation of Computer Programs",
+   "description": "Programming fundamentals in Python, Scheme and SQL: functions, recursion, data abstraction, object-oriented programming and interpreters.",
+   "topics": [
+    "programming"
+   ],
+   "level": "intro",
+   "editions": [
+    {
+     "year": 2021,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PL0my2vWlgboySadi9ApfZCNIDV2O5TSDh",
+     "video": true,
+     "added": "2026-10-19"
+    },
+    {
+     "year": 2026,
+     "term": "F",
+     "url": "https://cs61a.org/fa26/"
+    }
+   ],
+   "university": "berkeley",
+   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-61a"
+  },
+  {
+   "id": "berkeley-cs-61b",
+   "code": "CS 61B",
+   "title": "Data Structures",
+   "description": "Data structures and algorithms in Java: lists, trees, hash tables, graphs, sorting and searching, and asymptotic analysis.",
+   "topics": [
+    "programming"
+   ],
+   "level": "intro",
+   "editions": [
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PL8FaHk7qbOD44fDmItR1wrkor8XdfUXC6",
+     "video": true
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLnp31xXvnfRqRI8oWOVjY3gyP3yIb1ExM",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "F",
+     "url": "https://fa26.datastructur.es/"
+    },
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://sp26.datastructur.es/"
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://fa25.datastructur.es/"
+    },
+    {
+     "year": 2025,
+     "term": "S",
+     "url": "https://sp25.datastructur.es/"
+    },
+    {
+     "year": 2024,
+     "term": "F",
+     "url": "https://fa24.datastructur.es/"
+    },
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://sp24.datastructur.es/"
+    },
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://fa23.datastructur.es/"
+    },
+    {
+     "year": 2023,
+     "term": "S",
+     "url": "https://sp23.datastructur.es/"
+    },
+    {
+     "year": 2022,
+     "term": "F",
+     "url": "https://fa22.datastructur.es/"
+    },
+    {
+     "year": 2021,
+     "term": "S",
+     "url": "https://sp21.datastructur.es/"
+    },
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://fa20.datastructur.es/"
+    },
+    {
+     "year": 2019,
+     "term": "S",
+     "url": "https://sp19.datastructur.es/"
+    }
+   ],
+   "university": "berkeley",
+   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-61b"
+  },
+  {
+   "id": "berkeley-cs-182",
+   "code": "CS 182",
+   "aliases": [
+    "CS 282A"
+   ],
+   "title": "Designing, Visualizing and Understanding DNNs",
+   "description": "Deep neural networks: training, optimization, CNNs, RNNs, attention and transformers, generative models, and visualizing what networks learn.",
+   "topics": [
+    "deep-learning"
+   ],
+   "level": "intermediate",
+   "editions": [
+    {
+     "year": 2021,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PL_iWQOsE6TfVmKkQHucjPAoRtIJYt8a5A",
+     "video": true
+    },
+    {
+     "year": 2022,
+     "term": "S",
+     "url": "https://cs182sp22.github.io/"
+    },
+    {
+     "year": 2021,
+     "term": "S",
+     "url": "https://cs182sp21.github.io/"
+    }
+   ],
+   "university": "berkeley",
+   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-182"
+  },
+  {
+   "id": "cmu-10-701",
+   "code": "10-701",
+   "title": "Introduction to Machine Learning",
+   "description": "Graduate introduction to machine learning: supervised and unsupervised learning, probabilistic models, neural networks and core theory.",
+   "topics": [
+    "machine-learning",
+    "math-for-ml",
+    "probabilistic-models"
+   ],
+   "level": "intermediate",
+   "editions": [
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLsWN0V-b507g7dbQTUvFkKZEqdHR5Fh4P",
+     "video": true
+    },
+    {
+     "year": 2014,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PL7y-1rk2cCsDZCVz2xS7LrExqidHpJM3B",
+     "video": true
+    },
+    {
+     "year": 2013,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PL7y-1rk2cCsACP-WSqgaGLKQXD7HmN-gC",
+     "video": true
+    },
+    {
+     "year": 2024,
+     "url": "https://www.cs.cmu.edu/~hchai2/courses/10701/"
+    },
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://machinelearningcmu.github.io/F23-10701/"
+    },
+    {
+     "year": 2023,
+     "term": "S",
+     "url": "https://www.cs.cmu.edu/~aarti/Class/10701_Spring23/"
+    },
+    {
+     "year": 2021,
+     "term": "S",
+     "url": "https://www.cs.cmu.edu/~aarti/Class/10701_Spring21/"
+    },
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://www.cs.cmu.edu/~epxing/Class/10701-20/"
+    },
+    {
+     "year": 2013,
+     "url": "https://alex.smola.org/teaching/cmu2013-10-701/"
+    },
+    {
+     "year": 2011,
+     "term": "S",
+     "url": "https://www.cs.cmu.edu/~tom/10701_sp11/lectures.shtml"
+    }
+   ],
+   "university": "cmu",
+   "url": "https://kabartay.github.io/openunivcourses/#cmu-10-701"
+  },
+  {
+   "id": "cmu-11-785",
+   "code": "11-785",
+   "title": "Introduction to Deep Learning",
+   "description": "Introduction to deep learning: MLPs, CNNs, RNNs, attention and transformers, and generative models, with substantial coding homework.",
+   "topics": [
+    "deep-learning"
+   ],
+   "level": "intermediate",
+   "editions": [
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLp-0K3kfddPwarejN0RmVerKwkwgyvh3r",
+     "video": true
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLp-0K3kfddPxpDVLFdFwXzAS2TH-f-QX8",
+     "video": true
+    },
+    {
+     "year": 2025,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLp-0K3kfddPylfHM6O3cBkRGdSW3m6n1C",
+     "video": true
+    },
+    {
+     "year": 2024,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLp-0K3kfddPwpm8SuB262r4owIkS7NNJj",
+     "video": true
+    },
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLp-0K3kfddPxUJzAW0KxNNjGiK_hISFas",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "F",
+     "url": "https://deeplearning.cs.cmu.edu/F26/index.html"
+    },
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://deeplearning.cs.cmu.edu/S26/index.html"
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://deeplearning.cs.cmu.edu/F25/index.html"
+    },
+    {
+     "year": 2025,
+     "url": "https://deeplearning.cs.cmu.edu/S25/index.html"
+    },
+    {
+     "year": 2024,
+     "term": "F",
+     "url": "https://deeplearning.cs.cmu.edu/F24/index.html"
+    },
+    {
+     "year": 2024,
+     "url": "https://deeplearning.cs.cmu.edu/S24/index.html"
+    },
+    {
+     "year": 2023,
+     "url": "https://deeplearning.cs.cmu.edu/S23/index.html"
+    },
+    {
+     "year": 2022,
+     "url": "https://deeplearning.cs.cmu.edu/S22/index.html"
+    },
+    {
+     "year": 2021,
+     "url": "https://deeplearning.cs.cmu.edu/S21/index.html"
+    },
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://deeplearning.cs.cmu.edu/F20/index.html"
+    },
+    {
+     "year": 2020,
+     "term": "S",
+     "url": "https://deeplearning.cs.cmu.edu/S20/index.html"
+    }
+   ],
+   "university": "cmu",
+   "url": "https://kabartay.github.io/openunivcourses/#cmu-11-785"
+  },
+  {
+   "id": "cmu-10-703",
+   "code": "10-703",
+   "title": "Deep Reinforcement Learning",
+   "description": "Graduate deep reinforcement learning: bandits, value-based methods, policy gradients, model-based RL, imitation learning and RLHF.",
+   "topics": [
+    "reinforcement-learning",
+    "deep-learning"
+   ],
+   "level": "advanced",
+   "editions": [
+    {
+     "year": 2026,
+     "term": "F",
+     "url": "https://cmudeeprl.github.io/703website_f26/lectures/"
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://cmudeeprl.github.io/703website_f25/lectures/"
+    },
+    {
+     "year": 2024,
+     "term": "F",
+     "url": "https://cmudeeprl.github.io/703website_f24/lectures/"
+    },
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://cmudeeprl.github.io/703website_f23/lectures/"
+    },
+    {
+     "year": 2022,
+     "term": "F",
+     "url": "https://cmudeeprl.github.io/703website_f22/lectures/"
+    },
+    {
+     "year": 2021,
+     "term": "F",
+     "url": "https://cmudeeprl.github.io/703website_f21/lectures/"
+    },
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://cmudeeprl.github.io/703website_f20/lectures/"
+    }
+   ],
+   "university": "cmu",
+   "url": "https://kabartay.github.io/openunivcourses/#cmu-10-703"
+  },
+  {
+   "id": "cmu-11-611",
+   "code": "11-611",
+   "aliases": [
+    "11-411"
+   ],
+   "title": "Natural Language Processing",
+   "description": "Introductory NLP: language modeling, classification, word embeddings, sequence models, transformers and LLMs, with hands-on Python exercises.",
+   "topics": [
+    "nlp",
+    "llms"
+   ],
+   "level": "intermediate",
+   "editions": [
+    {
+     "year": 2020,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PL4YhK0pT0ZhXteJ2OTzg4vgySjxTU_QUs",
+     "video": true
+    },
+    {
+     "year": 2019,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PL4YhK0pT0ZhWJvqDbOygrPjzWb-p2b6qp",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "F",
+     "url": "https://www.cs.cmu.edu/~ehn/11-611/"
+    },
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://amirsoofi.github.io/11411-NLP-Spring2026/"
+    },
+    {
+     "year": 2025,
+     "url": "https://reecursion.github.io/11411-11611-nlp-website/"
+    }
+   ],
+   "university": "cmu",
+   "url": "https://kabartay.github.io/openunivcourses/#cmu-11-611"
+  },
+  {
+   "id": "cmu-11-711",
+   "code": "11-711",
+   "title": "Advanced Natural Language Processing",
+   "description": "Graduate NLP course on modern neural methods: language models, transformers, pre-training, fine-tuning, prompting and research practice.",
+   "topics": [
+    "nlp",
+    "llms"
+   ],
+   "level": "advanced",
+   "editions": [
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLqC25OT8ZpD15emhQhNjRLym77-sp2kAx",
+     "video": true
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLqC25OT8ZpD2-RuhyacIsODl5iJVgMjI3",
+     "video": true
+    },
+    {
+     "year": 2025,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLqC25OT8ZpD3WxQ0FwWMGPS_BcWdcKyZy",
+     "video": true
+    },
+    {
+     "year": 2024,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PL8PYTP1V4I8D4BeyjwWczukWq9d8PNyZp",
+     "video": true
+    },
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PL8PYTP1V4I8DZprnWryM4nR8IZl1ZXDjg",
+     "video": true
+    },
+    {
+     "year": 2022,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PL8PYTP1V4I8D0UkqW2fEhgLrnlDW9QK7z",
+     "video": true
+    },
+    {
+     "year": 2021,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PL8PYTP1V4I8AYSXn_GKVgwXVluCT9chJ6",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "S",
+     "url": "https://cmu-l3.github.io/anlp-spring2026/"
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://cmu-l3.github.io/anlp-fall2025/"
+    },
+    {
+     "year": 2025,
+     "term": "S",
+     "url": "https://cmu-l3.github.io/anlp-spring2025/"
+    },
+    {
+     "year": 2024,
+     "term": "F",
+     "url": "https://www.phontron.com/class/anlp-fall2024/"
+    },
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://www.phontron.com/class/anlp2024/"
+    },
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://cmu-anlp.github.io/"
+    },
+    {
+     "year": 2022,
+     "term": "F",
+     "url": "https://www.phontron.com/class/anlp2022/"
+    },
+    {
+     "year": 2021,
+     "term": "F",
+     "url": "https://www.phontron.com/class/anlp2021/"
+    }
+   ],
+   "university": "cmu",
+   "url": "https://kabartay.github.io/openunivcourses/#cmu-11-711"
+  },
+  {
+   "id": "cmu-11-777",
+   "code": "11-777",
+   "title": "Multimodal Machine Learning",
+   "description": "Graduate course on learning from multiple modalities (language, vision, audio): representation, alignment, fusion, and multimodal generation.",
+   "topics": [
+    "multimodal",
+    "deep-learning"
+   ],
+   "level": "advanced",
+   "editions": [
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PL-Fhd_vrvisMYs8A5j7sj8YW1wHhoJSmW",
+     "video": true
+    },
+    {
+     "year": 2022,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PL-Fhd_vrvisNM7pbbevXKAbT_Xmub37fA",
+     "video": true
+    },
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PL-Fhd_vrvisNup9YQs_TdLW7DQz-lda0G",
+     "video": true
+    },
+    {
+     "year": 2026,
+     "term": "F",
+     "url": "https://multicomp.cs.cmu.edu/mmml-course/fall2026/"
+    },
+    {
+     "year": 2023,
+     "term": "F",
+     "url": "https://multicomp.cs.cmu.edu/mmml-course/fall2023/"
+    },
+    {
+     "year": 2022,
+     "term": "F",
+     "url": "https://multicomp.cs.cmu.edu/mmml-course/fall2022/"
+    },
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://multicomp.cs.cmu.edu/mmml-course/fall2020/"
+    }
+   ],
+   "university": "cmu",
+   "url": "https://kabartay.github.io/openunivcourses/#cmu-11-777"
+  },
+  {
+   "id": "cmu-11-737",
+   "code": "11-737",
+   "title": "Multilingual Natural Language Processing",
+   "description": "Graduate course on NLP for many languages: multilingual and cross-lingual models, low-resource languages, and modeling morphology and syntax.",
+   "topics": [
+    "nlp"
+   ],
+   "level": "advanced",
+   "editions": [
+    {
+     "year": 2022,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PL8PYTP1V4I8BhCpzfdKKdd1OnTfLcyZr7",
+     "video": true
+    },
+    {
+     "year": 2020,
+     "url": "https://www.youtube.com/playlist?list=PL8PYTP1V4I8CHhppU6n1Q9-04m96D9gt5",
+     "video": true
+    },
+    {
+     "year": 2023,
+     "url": "https://www.cs.cmu.edu/~leili/course/11737mnlp23fa/"
+    },
+    {
+     "year": 2022,
+     "term": "S",
+     "url": "https://www.phontron.com/class/multiling2022/"
+    }
+   ],
+   "university": "cmu",
+   "url": "https://kabartay.github.io/openunivcourses/#cmu-11-737"
+  },
+  {
+   "id": "cmu-11-747",
+   "code": "11-747",
+   "title": "Neural Networks for Natural Language Processing",
+   "description": "Graduate course (2017-2021, followed by 11-711) on neural networks for NLP: embeddings, RNNs, attention, generation and structured prediction.",
+   "topics": [
+    "nlp",
+    "deep-learning"
+   ],
+   "level": "advanced",
+   "editions": [
+    {
+     "year": 2021,
+     "url": "https://www.youtube.com/playlist?list=PL8PYTP1V4I8AkaHEJ7lOOrlex-pcxS-XV",
+     "video": true
+    },
+    {
+     "year": 2020,
+     "url": "https://www.youtube.com/playlist?list=PL8PYTP1V4I8CJ7nMxMC8aXv8WqKYwj-aJ",
+     "video": true
+    },
+    {
+     "year": 2019,
+     "url": "https://www.youtube.com/playlist?list=PL8PYTP1V4I8Ajj7sY6sdtmjgkt7eo2VMs",
+     "video": true
+    },
+    {
+     "year": 2018,
+     "url": "https://www.youtube.com/playlist?list=PL8PYTP1V4I8Ba7-rY4FoB4-jfuJ7VDKEE",
+     "video": true
+    },
+    {
+     "year": 2021,
+     "url": "https://phontron.com/class/nn4nlp2021/schedule/class-introduction.html"
+    },
+    {
+     "year": 2020,
+     "url": "https://www.phontron.com/class/nn4nlp2020/"
+    },
+    {
+     "year": 2019,
+     "url": "https://www.phontron.com/class/nn4nlp2019/"
+    },
+    {
+     "year": 2018,
+     "url": "https://www.phontron.com/class/nn4nlp2018/"
+    },
+    {
+     "year": 2017,
+     "term": "F",
+     "url": "https://www.phontron.com/class/nn4nlp2017/"
+    }
+   ],
+   "university": "cmu",
+   "url": "https://kabartay.github.io/openunivcourses/#cmu-11-747"
+  },
+  {
+   "id": "cmu-11-891",
+   "code": "11-891",
+   "title": "Neural Code Generation",
+   "description": "Graduate course on modeling and generating code with neural language models: code LLMs, evaluation, and code agents.",
+   "topics": [
+    "llms",
+    "programming",
+    "nlp"
+   ],
+   "level": "advanced",
+   "editions": [
+    {
+     "year": 2025,
+     "url": "https://cmu-codegen.github.io/f2025/"
+    },
+    {
+     "year": 2024,
+     "url": "https://cmu-codegen.github.io/s2024/"
+    }
+   ],
+   "university": "cmu",
+   "url": "https://kabartay.github.io/openunivcourses/#cmu-11-891"
+  },
+  {
+   "id": "nyu-csci-ua-0472",
+   "code": "CSCI-UA 0472",
+   "title": "Artificial Intelligence",
+   "description": "Undergraduate AI; the public lectures by Alfredo Canziani cover learning-based AI: naive Bayes, perceptrons, logistic regression and NLP.",
+   "topics": [
+    "ai-foundations",
+    "machine-learning",
+    "nlp"
+   ],
+   "level": "intro",
+   "editions": [
+    {
+     "year": 2024,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLLHTzKZzVU9cH26X9VQ14lIA0aPwZiZTx",
+     "video": true
+    },
+    {
+     "year": 2024,
+     "url": "https://atcold.github.io/NYU-AISP24/"
+    }
+   ],
+   "university": "nyu",
+   "url": "https://kabartay.github.io/openunivcourses/#nyu-csci-ua-0472"
+  },
+  {
+   "id": "nyu-ds-ga-1008",
+   "code": "DS-GA 1008",
+   "title": "Deep Learning",
+   "description": "Graduate deep learning with Yann LeCun and Alfredo Canziani: backpropagation, CNNs, RNNs, energy-based, self-supervised and generative models.",
+   "topics": [
+    "deep-learning",
+    "generative-models"
+   ],
+   "level": "intermediate",
+   "editions": [
+    {
+     "year": 2022,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLLHTzKZzVU9d_3TcHbyiAjl5qCbpJR-o0",
+     "video": true
+    },
+    {
+     "year": 2021,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLLHTzKZzVU9e6xUfG10TkTWApKSZCzuBI",
+     "video": true
+    },
+    {
+     "year": 2020,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLLHTzKZzVU9eaEyErdV26ikyolxOsz6mq",
+     "video": true
+    },
+    {
+     "year": 2022,
+     "term": "F",
+     "url": "https://atcold.github.io/NYU-DLFL22/"
+    },
+    {
+     "year": 2021,
+     "url": "https://atcold.github.io/NYU-DLSP21/"
+    },
+    {
+     "year": 2020,
+     "url": "https://atcold.github.io/NYU-DLSP20/"
+    }
+   ],
+   "university": "nyu",
+   "url": "https://kabartay.github.io/openunivcourses/#nyu-ds-ga-1008"
+  },
+  {
+   "id": "nyu-nyu-ai-school",
+   "title": "NYU AI School",
+   "description": "Week-long introductory AI and machine learning school for first- and second-year undergraduates, with lectures and hands-on labs.",
+   "topics": [
+    "ai-foundations",
+    "machine-learning"
+   ],
+   "level": "intro",
+   "editions": [
+    {
+     "year": 2022,
+     "term": "W",
+     "url": "https://www.youtube.com/playlist?list=PLK-WVcT88mQ7IaaKl6eNORxhi1S0J0VX2",
+     "video": true
+    },
+    {
+     "year": 2021,
+     "term": "W",
+     "url": "https://www.youtube.com/playlist?list=PLK-WVcT88mQ5jDsQeEe80i0IKojvP3J_z",
+     "video": true
+    },
+    {
+     "year": 2024,
+     "term": "U",
+     "url": "https://nyu-mll.github.io/nyu-ai-school-2024/"
+    },
+    {
+     "year": 2023,
+     "term": "U",
+     "url": "https://nyu-mll.github.io/nyu-ai-school-2023/"
+    },
+    {
+     "year": 2022,
+     "term": "W",
+     "url": "https://nyu-mll.github.io/nyu-ai-school-2022/"
+    }
+   ],
+   "university": "nyu",
+   "url": "https://kabartay.github.io/openunivcourses/#nyu-nyu-ai-school"
+  },
+  {
+   "id": "uchicago-cmsc-35300",
+   "code": "CMSC 35300",
+   "aliases": [
+    "CMSC 25300",
+    "STAT 27700"
+   ],
+   "title": "Mathematical Foundations of Machine Learning",
+   "description": "The mathematics behind machine learning, centered on matrix methods: least squares, SVD, PCA, kernels, gradient descent and neural networks.",
+   "topics": [
+    "math-for-ml",
+    "machine-learning"
+   ],
+   "level": "intermediate",
+   "editions": [
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://www.youtube.com/playlist?list=PLcwJ7lE9nSHNy5cAZvIHFstwM37ztUXXB",
+     "video": true
+    },
+    {
+     "year": 2025,
+     "term": "F",
+     "url": "https://willett.psd.uchicago.edu/teaching/mathematical-foundations-of-machine-learning/"
+    },
+    {
+     "year": 2020,
+     "term": "F",
+     "url": "https://willett.psd.uchicago.edu/teaching/mathematical-foundations-of-machine-learning-fall-2020/"
+    },
+    {
+     "year": 2019,
+     "term": "F",
+     "url": "https://willett.psd.uchicago.edu/teaching/fall-2019-mathematical-foundations-of-machine-learning/"
+    },
+    {
+     "year": 2019,
+     "term": "W",
+     "url": "https://willett.psd.uchicago.edu/teaching/winter-2019-computer-science-25300-35300-mathematical-foundations-of-machine-learning/"
+    }
+   ],
+   "university": "uchicago",
+   "url": "https://kabartay.github.io/openunivcourses/#uchicago-cmsc-35300"
+  },
+  {
+   "id": "uchicago-stat-37710",
+   "code": "STAT 37710",
+   "aliases": [
+    "CMSC 35400"
+   ],
+   "title": "Machine Learning",
+   "description": "A systematic view of a range of contemporary machine learning algorithms including mixture models, deep learning, and nonparametric methods.",
+   "topics": [
+    "machine-learning",
+    "learning-theory",
+    "probabilistic-models"
+   ],
+   "level": "advanced",
+   "editions": [
+    {
+     "year": 2022,
+     "url": "https://congma1028.github.io/Teaching/STAT37710/index.html"
+    },
+    {
+     "year": 2021,
+     "url": "https://sites.google.com/uchicago.edu/stat-37710-cmsc-35400-w21/syllabus?authuser=0"
+    },
+    {
+     "year": 2020,
+     "term": "S",
+     "url": "https://willett.psd.uchicago.edu/teaching/stats37710-cmsc35400-s20/"
+    }
+   ],
+   "university": "uchicago",
+   "url": "https://kabartay.github.io/openunivcourses/#uchicago-stat-37710"
+  },
+  {
+   "id": "uchicago-ttic-31230",
+   "code": "TTIC 31230",
+   "aliases": [
+    "CMSC 31230"
+   ],
+   "title": "Fundamentals of Deep Learning",
+   "description": "Current methods in computer vision, natural language processing and reinforcement learning for games and robotics.",
+   "topics": [
+    "deep-learning",
+    "generative-models"
+   ],
+   "level": "advanced",
+   "editions": [
+    {
+     "year": 2024,
+     "url": "https://mcallester.github.io/ttic-31230/"
+    },
+    {
+     "year": 2020,
+     "url": "https://adam-dziedzic.com/ttic-31230/"
+    }
+   ],
+   "university": "uchicago",
+   "url": "https://kabartay.github.io/openunivcourses/#uchicago-ttic-31230"
+  },
+  {
+   "id": "caltech-cs-155",
+   "code": "CS 155",
+   "aliases": [
+    "CNS 155",
+    "EE 155"
+   ],
+   "title": "Machine Learning and Data Mining",
+   "description": "Covers popular machine learning and data mining methods, practical applications, foundational concepts and recent research developments.",
+   "topics": [
+    "machine-learning",
+    "data-science"
+   ],
+   "level": "intermediate",
+   "added": "2026-10-19",
+   "editions": [
+    {
+     "year": 2025,
+     "term": "W",
+     "url": "https://sites.google.com/view/cs155machinelearningdatam/"
+    }
+   ],
+   "university": "caltech",
+   "url": "https://kabartay.github.io/openunivcourses/#caltech-cs-155"
+  },
+  {
+   "id": "caltech-cs-156",
+   "code": "CS 156",
+   "aliases": [
+    "CNS 156",
+    "EE 156"
+   ],
+   "title": "Learning from Data",
+   "description": "Machine learning theory, algorithms and applications, balancing mathematical foundations and heuristic approaches with practical implementation.",
+   "topics": [
+    "machine-learning",
+    "learning-theory"
+   ],
+   "level": "intro",
+   "added": "2026-10-19",
+   "editions": [
+    {
+     "year": 2012,
+     "term": "S",
+     "url": "https://www.youtube.com/playlist?list=PLD63A284B7615313A",
+     "video": true
+    },
+    {
+     "year": 2012,
+     "term": "S",
+     "url": "https://work.caltech.edu/telecourse.html"
+    }
+   ],
+   "university": "caltech",
+   "url": "https://kabartay.github.io/openunivcourses/#caltech-cs-156"
+  },
+  {
+   "id": "caltech-ai-tools-for-everyone-a-hands-on-learning-lab",
+   "title": "AI Tools for Everyone: A Hands-On Learning Lab",
+   "description": "Hands-on with ChatGPT, Claude, Gemini, NotebookLM and Perplexity for writing, research and design: prompting, assistants and integrations.",
+   "topics": [
+    "llms",
+    "ai-foundations"
+   ],
+   "level": "intro",
+   "added": "2026-10-19",
+   "editions": [
+    {
+     "year": 2026,
+     "term": "F",
+     "url": "https://ctme.caltech.edu/artificial-intelligence-tools-for-everyone-online.html"
+    }
+   ],
+   "university": "caltech",
+   "url": "https://kabartay.github.io/openunivcourses/#caltech-ai-tools-for-everyone-a-hands-on-learning-lab"
+  }
+ ],
+ "paths": [
+  {
+   "id": "ml-foundations",
+   "title": "Machine learning from the ground up",
+   "description": "From programming and data to the core of machine learning and a first look at deep learning.",
+   "steps": [
+    {
+     "course": "berkeley-cs-61a",
+     "note": "Programming and abstraction in Python"
+    },
+    {
+     "course": "berkeley-data-c8",
+     "note": "Data, statistics and visualization"
+    },
+    {
+     "course": "mit-6-036",
+     "note": "Core algorithms in a gentle first course"
+    },
+    {
+     "course": "stanford-cs229",
+     "note": "The classic course with the math behind the methods"
+    },
+    {
+     "course": "stanford-cs230",
+     "note": "Deep learning and how to run a project"
+    }
+   ]
+  },
+  {
+   "id": "deep-learning-llms",
+   "title": "Deep learning to language models",
+   "description": "Neural networks, then NLP, then building and studying large language models.",
+   "steps": [
+    {
+     "course": "mit-6-s191",
+     "note": "A fast bootcamp through modern deep learning"
+    },
+    {
+     "course": "cmu-11-785",
+     "note": "Deep learning in depth, with heavy coursework"
+    },
+    {
+     "course": "stanford-cs224n",
+     "note": "NLP with deep learning, up to transformers"
+    },
+    {
+     "course": "stanford-cs336",
+     "note": "Build a language model end to end"
+    },
+    {
+     "course": "stanford-cs25",
+     "note": "Talks from researchers at the frontier"
+    }
+   ]
+  },
+  {
+   "id": "vision-generative",
+   "title": "Vision and generative models",
+   "description": "How machines see, and how models learn to generate images and other data.",
+   "steps": [
+    {
+     "course": "stanford-cs231n",
+     "note": "CNNs and vision transformers"
+    },
+    {
+     "course": "mit-6-8300",
+     "note": "Vision from early to high-level, with learning methods"
+    },
+    {
+     "course": "stanford-cs236",
+     "note": "VAEs, flows, GANs and diffusion"
+    },
+    {
+     "course": "berkeley-cs-294-158",
+     "note": "Generative models and self-supervised learning in depth"
+    }
+   ]
+  },
+  {
+   "id": "reinforcement-learning",
+   "title": "Reinforcement learning",
+   "description": "From search and decision making to deep RL and the theory underneath.",
+   "steps": [
+    {
+     "course": "berkeley-cs-188",
+     "note": "Search, MDPs and a first look at RL"
+    },
+    {
+     "course": "stanford-cs234",
+     "note": "The core methods of reinforcement learning"
+    },
+    {
+     "course": "berkeley-cs-285",
+     "note": "Deep RL: policy gradients, actor-critic, model-based"
+    },
+    {
+     "course": "mit-6-7920",
+     "note": "The mathematical foundations"
+    }
+   ]
+  }
+ ]
+}
