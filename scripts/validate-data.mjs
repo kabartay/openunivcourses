@@ -1,10 +1,11 @@
 // Strict check of src/data/*.yaml, run before every build (npm run build) and in CI.
 // Fails on unknown fields, non-https URLs, unknown universities, missing logo files, duplicate
-// ids, ids shared with a university, and editions that would show the same button twice.
+// ids, ids shared with a university, editions that would show the same button twice, and learning
+// paths that name an unknown or repeated course.
 import { readFileSync, existsSync } from 'node:fs';
 import yaml from 'js-yaml';
 import { z } from 'astro/zod';
-import { universitySchema, courseFields } from '../src/data/schema.mjs';
+import { universitySchema, courseFields, pathFields } from '../src/data/schema.mjs';
 
 const load = (path) => yaml.load(readFileSync(new URL(`../${path}`, import.meta.url), 'utf8'));
 const problems = [];
@@ -17,6 +18,7 @@ const asList = (data, file) => {
 };
 const universities = asList(load('src/data/universities.yaml'), 'universities.yaml');
 const courses = asList(load('src/data/courses.yaml'), 'courses.yaml');
+const paths = asList(load('src/data/paths.yaml'), 'paths.yaml');
 
 const courseSchema = z.object({ ...courseFields, university: z.string() }).strict();
 const check = (schema, entry, where) => {
@@ -50,9 +52,21 @@ courses.forEach((c, i) => {
   });
 });
 
+const pathSchema = z.object(pathFields(z.string())).strict();
+const pathIds = new Set();
+paths.forEach((p, i) => {
+  const where = `paths.yaml #${i + 1} (${p?.id ?? 'no id'})`;
+  check(pathSchema, p, where);
+  if (pathIds.has(p?.id)) report(where, 'duplicate id');
+  pathIds.add(p?.id);
+  const steps = (p?.steps ?? []).map((s) => s?.course);
+  steps.forEach((id, j) => { if (!courseIds.has(id)) report(where, `steps.${j}: unknown course "${id}"`); });
+  if (new Set(steps).size !== steps.length) report(where, 'a course appears twice');
+});
+
 if (problems.length) {
   console.error(`✗ ${problems.length} problem(s) in src/data:\n  ${problems.join('\n  ')}`);
   process.exit(1);
 }
 const editions = courses.reduce((n, c) => n + c.editions.length, 0);
-console.log(`✓ src/data is valid: ${universities.length} universities, ${courses.length} courses, ${editions} editions`);
+console.log(`✓ src/data is valid: ${universities.length} universities, ${courses.length} courses, ${editions} editions, ${paths.length} learning paths`);

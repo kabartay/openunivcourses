@@ -9,7 +9,8 @@
     "validate": "node scripts/validate-data.mjs",
     "build": "npm run validate && astro build",
     "preview": "astro preview",
-    "check:youtube": "node scripts/check-youtube.mjs"
+    "check:youtube": "node scripts/check-youtube.mjs",
+    "check:fresh": "node scripts/check-stale.mjs"
   },
   "dependencies": {
     "astro": "7.3.5"

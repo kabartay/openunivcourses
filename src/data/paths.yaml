@@ -1,0 +1,40 @@
+# Learning paths: a few short sequences through the list, shown under "Start here".
+# Each step names a course id from courses.yaml and says in one line why it comes there.
+
+- id: ml-foundations
+  title: Machine learning from the ground up
+  description: From programming and data to the core of machine learning and a first look at deep learning.
+  steps:
+    - { course: berkeley-cs-61a, note: "Programming and abstraction in Python" }
+    - { course: berkeley-data-c8, note: "Data, statistics and visualization" }
+    - { course: mit-6-036, note: "Core algorithms in a gentle first course" }
+    - { course: stanford-cs229, note: "The classic course with the math behind the methods" }
+    - { course: stanford-cs230, note: "Deep learning and how to run a project" }
+
+- id: deep-learning-llms
+  title: Deep learning to language models
+  description: Neural networks, then NLP, then building and studying large language models.
+  steps:
+    - { course: mit-6-s191, note: "A fast bootcamp through modern deep learning" }
+    - { course: cmu-11-785, note: "Deep learning in depth, with heavy coursework" }
+    - { course: stanford-cs224n, note: "NLP with deep learning, up to transformers" }
+    - { course: stanford-cs336, note: "Build a language model end to end" }
+    - { course: stanford-cs25, note: "Talks from researchers at the frontier" }
+
+- id: vision-generative
+  title: Vision and generative models
+  description: How machines see, and how models learn to generate images and other data.
+  steps:
+    - { course: stanford-cs231n, note: "CNNs and vision transformers" }
+    - { course: mit-6-8300, note: "Vision from early to high-level, with learning methods" }
+    - { course: stanford-cs236, note: "VAEs, flows, GANs and diffusion" }
+    - { course: berkeley-cs-294-158, note: "Generative models and self-supervised learning in depth" }
+
+- id: reinforcement-learning
+  title: Reinforcement learning
+  description: From search and decision making to deep RL and the theory underneath.
+  steps:
+    - { course: berkeley-cs-188, note: "Search, MDPs and a first look at RL" }
+    - { course: stanford-cs234, note: "The core methods of reinforcement learning" }
+    - { course: berkeley-cs-285, note: "Deep RL: policy gradients, actor-critic, model-based" }
+    - { course: mit-6-7920, note: "The mathematical foundations" }

@@ -7,6 +7,7 @@
 #   generative-models, llms, learning-theory, math-for-ml, probabilistic-models, healthcare, biology,
 #   creative-ai, ai-foundations, data-science, programming, multimodal, mlops
 # level: intro | intermediate | advanced
+# added: "YYYY-MM-DD" on a new course or edition; shows a New badge and goes into the feed.
 
 - id: mit-6-036
   university: mit
@@ -93,6 +94,7 @@
   description: "Deep learning theory and applications: architectures, geometry, invariances, backpropagation, generalization, vision, NLP and robotics."
   topics: [deep-learning]
   level: advanced
+  added: "2026-10-18"
   editions:
     - { year: 2024, term: F, url: "https://www.youtube.com/playlist?list=PLUl4u3cNGP63URZnh5iqBzDTDYPUTQT-8", video: true }
     - { year: 2026, term: F, url: "https://deeplearning6-7960.github.io/" }
@@ -107,6 +109,7 @@
   description: Fundamental and advanced computer vision, from early to high-level vision, including machine learning and convolutional networks for vision.
   topics: [computer-vision, deep-learning]
   level: advanced
+  added: "2026-10-18"
   editions:
     - { year: 2026, term: S, url: "https://scenerepresentations.org/courses/2026/spring/advances-in-cv/" }
     - { year: 2025, term: S, url: "https://scenerepresentations.org/courses/2025/spring/advances-in-cv/" }
@@ -120,6 +123,7 @@
   description: Syntactic, semantic and discourse processing, with traditional and deep learning methods for extraction, translation, dialogue and summarization.
   topics: [nlp]
   level: advanced
+  added: "2026-10-18"
   editions:
     - { year: 2021, term: S, url: "https://www.mit.edu/~jda/teaching/6.864/sp21/" }
     - { year: 2020, term: S, url: "https://www.mit.edu/~jda/teaching/6.864/sp20/" }
@@ -184,6 +188,7 @@
   description: "Mathematical foundations of reinforcement learning: MDPs, dynamic programming, Q-learning, bandits and stochastic approximation."
   topics: [reinforcement-learning, math-for-ml]
   level: advanced
+  added: "2026-10-18"
   editions:
     - { year: 2026, term: F, url: "https://web.mit.edu/6.7920/www/index.html" }
     - { year: 2022, term: F, url: "https://web.mit.edu/6.7950/www/" }
@@ -195,6 +200,7 @@
   description: Covers fundamental and advanced techniques in this field at the intersection of computer vision, computer graphics, and geometric deep learning.
   topics: [computer-vision, deep-learning]
   level: advanced
+  added: "2026-10-18"
   editions:
     - { year: 2023, term: F, url: "https://scenerepresentations.org/courses/2023/fall/inverse-graphics/" }
     - { year: 2022, term: F, url: "https://scenerepresentations.org/courses/2022/fall/inverse-graphics/" }
@@ -207,6 +213,7 @@
   description: Statistical inference with probabilistic graphical models, a foundation for machine learning, signal processing, AI, computer vision and control.
   topics: [probabilistic-models, math-for-ml]
   level: advanced
+  added: "2026-10-18"
   editions:
     - { year: 2014, term: F, url: "https://ocw.mit.edu/courses/6-438-algorithms-for-inference-fall-2014/pages/syllabus/" }
 
@@ -370,6 +377,7 @@
   description: Presents fundamentals about the modeling, theory, ethics, systems aspects and advances of LLMs.
   topics: [llms, nlp]
   level: advanced
+  added: "2026-10-18"
   editions:
     - { year: 2023, term: W, url: "https://stanford-cs324.github.io/winter2023/" }
     - { year: 2022, term: W, url: "https://stanford-cs324.github.io/winter2022/" }
@@ -381,6 +389,7 @@
   description: Presents latest breakthroughs in AI, from large language models like GPT to applications in art, biology, and robotics.
   topics: [llms, deep-learning]
   level: intermediate
+  added: "2026-10-18"
   editions:
     - { year: 2026, term: S, url: "https://web.stanford.edu/class/cs25/" }
     - { year: 2025, term: S, url: "https://web.stanford.edu/class/cs25/past/cs25-v5/" }
@@ -410,6 +419,7 @@
   description: Provides an iterative framework for developing real-world machine learning systems that are deployable, reliable, and scalable.
   topics: [mlops, machine-learning]
   level: intermediate
+  added: "2026-10-18"
   editions:
     - { year: 2022, term: W, url: "https://stanford-cs329s.github.io/" }
     - { year: 2021, term: W, url: "https://stanford-cs329s.github.io/2021/" }
@@ -421,6 +431,7 @@
   description: "Project-based course on building production-ready AI applications: reasoning models, agentic workflows and responsible AI development."
   topics: [llms, generative-models]
   level: intermediate
+  added: "2026-10-18"
   editions:
     - { year: 2026, term: W, url: "https://web.stanford.edu/class/cs224g/" }
 
@@ -431,6 +442,7 @@
   description: Provides a deep understanding of the fundamental principles and engineering trade-offs involved in designing modern parallel computing systems.
   topics: [programming]
   level: intermediate
+  added: "2026-10-18"
   editions:
     - { year: 2023, term: F, url: "https://www.youtube.com/playlist?list=PLoROMvodv4rMp7MTFr4hQsDEcX7Bx6Odp", video: true }
     - { year: 2025, term: F, url: "https://gfxcourses.stanford.edu/cs149/fall25" }
@@ -448,6 +460,7 @@
   description: "Programming in C and machine-level code: data representation, compilation, optimization, computer arithmetic, memory, debugging and performance."
   topics: [programming]
   level: intro
+  added: "2026-10-18"
   editions:
     - { year: 2026, term: F, url: "https://web.stanford.edu/class/cs107/" }
     - { year: 2025, term: F, url: "https://web.stanford.edu/class/archive/cs/cs107/cs107.1262/" }
@@ -612,7 +625,7 @@
   topics: [programming]
   level: intro
   editions:
-    - { year: 2021, term: F, url: "https://www.youtube.com/playlist?list=PL0my2vWlgboySadi9ApfZCNIDV2O5TSDh", video: true }
+    - { year: 2021, term: F, url: "https://www.youtube.com/playlist?list=PL0my2vWlgboySadi9ApfZCNIDV2O5TSDh", video: true, added: "2026-10-19" }
     - { year: 2026, term: F, url: "https://cs61a.org/fa26/" }
 
 - id: berkeley-cs-61b
@@ -895,6 +908,7 @@
   description: Covers popular machine learning and data mining methods, practical applications, foundational concepts and recent research developments.
   topics: [machine-learning, data-science]
   level: intermediate
+  added: "2026-10-19"
   editions:
     - { year: 2025, term: W, url: "https://sites.google.com/view/cs155machinelearningdatam/" }
 
@@ -906,6 +920,7 @@
   description: Machine learning theory, algorithms and applications, balancing mathematical foundations and heuristic approaches with practical implementation.
   topics: [machine-learning, learning-theory]
   level: intro
+  added: "2026-10-19"
   editions:
     - { year: 2012, term: S, url: "https://www.youtube.com/playlist?list=PLD63A284B7615313A", video: true }
     - { year: 2012, term: S, url: "https://work.caltech.edu/telecourse.html" }
@@ -916,5 +931,6 @@
   description: "Hands-on with ChatGPT, Claude, Gemini, NotebookLM and Perplexity for writing, research and design: prompting, assistants and integrations."
   topics: [llms, ai-foundations]
   level: intro
+  added: "2026-10-19"
   editions:
     - { year: 2026, term: F, url: "https://ctme.caltech.edu/artificial-intelligence-tools-for-everyone-online.html" }
