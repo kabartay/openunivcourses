@@ -1,55 +1,55 @@
 {
  "schemaVersion": 1,
- "generated": "2026-11-28T13:41:06.561Z",
- "source": "https://kabartay.github.io/openunivcourses/",
+ "generated": "2026-11-28T14:09:16.781Z",
+ "source": "https://www.organokov.com/openunivcourses/",
  "universities": [
   {
    "id": "mit",
    "name": "Massachusetts Institute of Technology",
    "short": "MIT",
-   "logo": "https://kabartay.github.io/openunivcourses/images/logos/mit.svg",
+   "logo": "https://www.organokov.com/openunivcourses/images/logos/mit.svg",
    "website": "https://www.mit.edu"
   },
   {
    "id": "stanford",
    "name": "Stanford University",
    "short": "Stanford",
-   "logo": "https://kabartay.github.io/openunivcourses/images/logos/stanford.png",
+   "logo": "https://www.organokov.com/openunivcourses/images/logos/stanford.png",
    "website": "https://www.stanford.edu"
   },
   {
    "id": "berkeley",
    "name": "University of California, Berkeley",
    "short": "UC Berkeley",
-   "logo": "https://kabartay.github.io/openunivcourses/images/logos/berkeley.png",
+   "logo": "https://www.organokov.com/openunivcourses/images/logos/berkeley.png",
    "website": "https://www.berkeley.edu"
   },
   {
    "id": "cmu",
    "name": "Carnegie Mellon University",
    "short": "CMU",
-   "logo": "https://kabartay.github.io/openunivcourses/images/logos/cmu.png",
+   "logo": "https://www.organokov.com/openunivcourses/images/logos/cmu.png",
    "website": "https://www.cmu.edu"
   },
   {
    "id": "nyu",
    "name": "New York University",
    "short": "NYU",
-   "logo": "https://kabartay.github.io/openunivcourses/images/logos/nyu.png",
+   "logo": "https://www.organokov.com/openunivcourses/images/logos/nyu.png",
    "website": "https://www.nyu.edu"
   },
   {
    "id": "uchicago",
    "name": "University of Chicago",
    "short": "UChicago",
-   "logo": "https://kabartay.github.io/openunivcourses/images/logos/uchicago.jpg",
+   "logo": "https://www.organokov.com/openunivcourses/images/logos/uchicago.jpg",
    "website": "https://www.uchicago.edu"
   },
   {
    "id": "caltech",
    "name": "California Institute of Technology",
    "short": "Caltech",
-   "logo": "https://kabartay.github.io/openunivcourses/images/logos/caltech.svg",
+   "logo": "https://www.organokov.com/openunivcourses/images/logos/caltech.svg",
    "website": "https://www.caltech.edu"
   }
  ],
@@ -85,7 +85,7 @@
     }
    ],
    "university": "mit",
-   "url": "https://kabartay.github.io/openunivcourses/#mit-6-036"
+   "url": "https://www.organokov.com/openunivcourses/#mit-6-036"
   },
   {
    "id": "mit-6-s191",
@@ -146,7 +146,7 @@
     }
    ],
    "university": "mit",
-   "url": "https://kabartay.github.io/openunivcourses/#mit-6-s191"
+   "url": "https://www.organokov.com/openunivcourses/#mit-6-s191"
   },
   {
    "id": "mit-6-s087",
@@ -176,7 +176,7 @@
     }
    ],
    "university": "mit",
-   "url": "https://kabartay.github.io/openunivcourses/#mit-6-s087"
+   "url": "https://www.organokov.com/openunivcourses/#mit-6-s087"
   },
   {
    "id": "mit-6-874",
@@ -210,7 +210,7 @@
     }
    ],
    "university": "mit",
-   "url": "https://kabartay.github.io/openunivcourses/#mit-6-874"
+   "url": "https://www.organokov.com/openunivcourses/#mit-6-874"
   },
   {
    "id": "mit-6-s192",
@@ -234,7 +234,7 @@
     }
    ],
    "university": "mit",
-   "url": "https://kabartay.github.io/openunivcourses/#mit-6-s192"
+   "url": "https://www.organokov.com/openunivcourses/#mit-6-s192"
   },
   {
    "id": "mit-lectures-on-deep-learning-robotics-and-ai-lex-fridman",
@@ -253,7 +253,7 @@
     }
    ],
    "university": "mit",
-   "url": "https://kabartay.github.io/openunivcourses/#mit-lectures-on-deep-learning-robotics-and-ai-lex-fridman"
+   "url": "https://www.organokov.com/openunivcourses/#mit-lectures-on-deep-learning-robotics-and-ai-lex-fridman"
   },
   {
    "id": "mit-6-7960",
@@ -289,7 +289,7 @@
     }
    ],
    "university": "mit",
-   "url": "https://kabartay.github.io/openunivcourses/#mit-6-7960"
+   "url": "https://www.organokov.com/openunivcourses/#mit-6-7960"
   },
   {
    "id": "mit-6-8300",
@@ -323,7 +323,7 @@
     }
    ],
    "university": "mit",
-   "url": "https://kabartay.github.io/openunivcourses/#mit-6-8300"
+   "url": "https://www.organokov.com/openunivcourses/#mit-6-8300"
   },
   {
    "id": "mit-6-864",
@@ -356,7 +356,7 @@
     }
    ],
    "university": "mit",
-   "url": "https://kabartay.github.io/openunivcourses/#mit-6-864"
+   "url": "https://www.organokov.com/openunivcourses/#mit-6-864"
   },
   {
    "id": "mit-9-520",
@@ -419,7 +419,7 @@
     }
    ],
    "university": "mit",
-   "url": "https://kabartay.github.io/openunivcourses/#mit-9-520"
+   "url": "https://www.organokov.com/openunivcourses/#mit-9-520"
   },
   {
    "id": "mit-6-8701",
@@ -469,7 +469,7 @@
     }
    ],
    "university": "mit",
-   "url": "https://kabartay.github.io/openunivcourses/#mit-6-8701"
+   "url": "https://www.organokov.com/openunivcourses/#mit-6-8701"
   },
   {
    "id": "mit-6-7930",
@@ -529,7 +529,7 @@
     }
    ],
    "university": "mit",
-   "url": "https://kabartay.github.io/openunivcourses/#mit-6-7930"
+   "url": "https://www.organokov.com/openunivcourses/#mit-6-7930"
   },
   {
    "id": "mit-6-7920",
@@ -558,7 +558,7 @@
     }
    ],
    "university": "mit",
-   "url": "https://kabartay.github.io/openunivcourses/#mit-6-7920"
+   "url": "https://www.organokov.com/openunivcourses/#mit-6-7920"
   },
   {
    "id": "mit-6-s980",
@@ -584,7 +584,7 @@
     }
    ],
    "university": "mit",
-   "url": "https://kabartay.github.io/openunivcourses/#mit-6-s980"
+   "url": "https://www.organokov.com/openunivcourses/#mit-6-s980"
   },
   {
    "id": "mit-6-7810",
@@ -608,7 +608,7 @@
     }
    ],
    "university": "mit",
-   "url": "https://kabartay.github.io/openunivcourses/#mit-6-7810"
+   "url": "https://www.organokov.com/openunivcourses/#mit-6-7810"
   },
   {
    "id": "stanford-cs229",
@@ -735,7 +735,7 @@
     }
    ],
    "university": "stanford",
-   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs229"
+   "url": "https://www.organokov.com/openunivcourses/#stanford-cs229"
   },
   {
    "id": "stanford-cs230",
@@ -766,7 +766,7 @@
     }
    ],
    "university": "stanford",
-   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs230"
+   "url": "https://www.organokov.com/openunivcourses/#stanford-cs230"
   },
   {
    "id": "stanford-cs231n",
@@ -853,7 +853,7 @@
     }
    ],
    "university": "stanford",
-   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs231n"
+   "url": "https://www.organokov.com/openunivcourses/#stanford-cs231n"
   },
   {
    "id": "stanford-cs221",
@@ -966,7 +966,7 @@
     }
    ],
    "university": "stanford",
-   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs221"
+   "url": "https://www.organokov.com/openunivcourses/#stanford-cs221"
   },
   {
    "id": "stanford-cs224n",
@@ -1072,7 +1072,7 @@
     }
    ],
    "university": "stanford",
-   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs224n"
+   "url": "https://www.organokov.com/openunivcourses/#stanford-cs224n"
   },
   {
    "id": "stanford-cs234",
@@ -1138,7 +1138,7 @@
     }
    ],
    "university": "stanford",
-   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs234"
+   "url": "https://www.organokov.com/openunivcourses/#stanford-cs234"
   },
   {
    "id": "stanford-cs336",
@@ -1181,7 +1181,7 @@
     }
    ],
    "university": "stanford",
-   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs336"
+   "url": "https://www.organokov.com/openunivcourses/#stanford-cs336"
   },
   {
    "id": "stanford-cs324",
@@ -1207,7 +1207,7 @@
     }
    ],
    "university": "stanford",
-   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs324"
+   "url": "https://www.organokov.com/openunivcourses/#stanford-cs324"
   },
   {
    "id": "stanford-cs25",
@@ -1253,7 +1253,7 @@
     }
    ],
    "university": "stanford",
-   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs25"
+   "url": "https://www.organokov.com/openunivcourses/#stanford-cs25"
   },
   {
    "id": "stanford-cs236",
@@ -1295,7 +1295,7 @@
     }
    ],
    "university": "stanford",
-   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs236"
+   "url": "https://www.organokov.com/openunivcourses/#stanford-cs236"
   },
   {
    "id": "stanford-cs329s",
@@ -1321,7 +1321,7 @@
     }
    ],
    "university": "stanford",
-   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs329s"
+   "url": "https://www.organokov.com/openunivcourses/#stanford-cs329s"
   },
   {
    "id": "stanford-cs224g",
@@ -1342,7 +1342,7 @@
     }
    ],
    "university": "stanford",
-   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs224g"
+   "url": "https://www.organokov.com/openunivcourses/#stanford-cs224g"
   },
   {
    "id": "stanford-cs149",
@@ -1398,7 +1398,7 @@
     }
    ],
    "university": "stanford",
-   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs149"
+   "url": "https://www.organokov.com/openunivcourses/#stanford-cs149"
   },
   {
    "id": "stanford-cs107",
@@ -1443,7 +1443,7 @@
     }
    ],
    "university": "stanford",
-   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs107"
+   "url": "https://www.organokov.com/openunivcourses/#stanford-cs107"
   },
   {
    "id": "stanford-cs228",
@@ -1468,7 +1468,7 @@
     }
    ],
    "university": "stanford",
-   "url": "https://kabartay.github.io/openunivcourses/#stanford-cs228"
+   "url": "https://www.organokov.com/openunivcourses/#stanford-cs228"
   },
   {
    "id": "berkeley-cs-194-080",
@@ -1491,7 +1491,7 @@
     }
    ],
    "university": "berkeley",
-   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-194-080"
+   "url": "https://www.organokov.com/openunivcourses/#berkeley-cs-194-080"
   },
   {
    "id": "berkeley-cs-294-158",
@@ -1533,7 +1533,7 @@
     }
    ],
    "university": "berkeley",
-   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-294-158"
+   "url": "https://www.organokov.com/openunivcourses/#berkeley-cs-294-158"
   },
   {
    "id": "berkeley-cs-288",
@@ -1584,7 +1584,7 @@
     }
    ],
    "university": "berkeley",
-   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-288"
+   "url": "https://www.organokov.com/openunivcourses/#berkeley-cs-288"
   },
   {
    "id": "berkeley-cs-188",
@@ -1670,7 +1670,7 @@
     }
    ],
    "university": "berkeley",
-   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-188"
+   "url": "https://www.organokov.com/openunivcourses/#berkeley-cs-188"
   },
   {
    "id": "berkeley-cs-189",
@@ -1747,7 +1747,7 @@
     }
    ],
    "university": "berkeley",
-   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-189"
+   "url": "https://www.organokov.com/openunivcourses/#berkeley-cs-189"
   },
   {
    "id": "berkeley-cs-285",
@@ -1838,7 +1838,7 @@
     }
    ],
    "university": "berkeley",
-   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-285"
+   "url": "https://www.organokov.com/openunivcourses/#berkeley-cs-285"
   },
   {
    "id": "berkeley-data-c8",
@@ -1947,7 +1947,7 @@
     }
    ],
    "university": "berkeley",
-   "url": "https://kabartay.github.io/openunivcourses/#berkeley-data-c8"
+   "url": "https://www.organokov.com/openunivcourses/#berkeley-data-c8"
   },
   {
    "id": "berkeley-cs-61a",
@@ -1973,7 +1973,7 @@
     }
    ],
    "university": "berkeley",
-   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-61a"
+   "url": "https://www.organokov.com/openunivcourses/#berkeley-cs-61a"
   },
   {
    "id": "berkeley-cs-61b",
@@ -2059,7 +2059,7 @@
     }
    ],
    "university": "berkeley",
-   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-61b"
+   "url": "https://www.organokov.com/openunivcourses/#berkeley-cs-61b"
   },
   {
    "id": "berkeley-cs-182",
@@ -2092,7 +2092,7 @@
     }
    ],
    "university": "berkeley",
-   "url": "https://kabartay.github.io/openunivcourses/#berkeley-cs-182"
+   "url": "https://www.organokov.com/openunivcourses/#berkeley-cs-182"
   },
   {
    "id": "cmu-10-701",
@@ -2159,7 +2159,7 @@
     }
    ],
    "university": "cmu",
-   "url": "https://kabartay.github.io/openunivcourses/#cmu-10-701"
+   "url": "https://www.organokov.com/openunivcourses/#cmu-10-701"
   },
   {
    "id": "cmu-11-785",
@@ -2253,7 +2253,7 @@
     }
    ],
    "university": "cmu",
-   "url": "https://kabartay.github.io/openunivcourses/#cmu-11-785"
+   "url": "https://www.organokov.com/openunivcourses/#cmu-11-785"
   },
   {
    "id": "cmu-10-703",
@@ -2303,7 +2303,7 @@
     }
    ],
    "university": "cmu",
-   "url": "https://kabartay.github.io/openunivcourses/#cmu-10-703"
+   "url": "https://www.organokov.com/openunivcourses/#cmu-10-703"
   },
   {
    "id": "cmu-11-611",
@@ -2347,7 +2347,7 @@
     }
    ],
    "university": "cmu",
-   "url": "https://kabartay.github.io/openunivcourses/#cmu-11-611"
+   "url": "https://www.organokov.com/openunivcourses/#cmu-11-611"
   },
   {
    "id": "cmu-11-711",
@@ -2444,7 +2444,7 @@
     }
    ],
    "university": "cmu",
-   "url": "https://kabartay.github.io/openunivcourses/#cmu-11-711"
+   "url": "https://www.organokov.com/openunivcourses/#cmu-11-711"
   },
   {
    "id": "cmu-11-777",
@@ -2497,7 +2497,7 @@
     }
    ],
    "university": "cmu",
-   "url": "https://kabartay.github.io/openunivcourses/#cmu-11-777"
+   "url": "https://www.organokov.com/openunivcourses/#cmu-11-777"
   },
   {
    "id": "cmu-11-737",
@@ -2531,7 +2531,7 @@
     }
    ],
    "university": "cmu",
-   "url": "https://kabartay.github.io/openunivcourses/#cmu-11-737"
+   "url": "https://www.organokov.com/openunivcourses/#cmu-11-737"
   },
   {
    "id": "cmu-11-747",
@@ -2587,7 +2587,7 @@
     }
    ],
    "university": "cmu",
-   "url": "https://kabartay.github.io/openunivcourses/#cmu-11-747"
+   "url": "https://www.organokov.com/openunivcourses/#cmu-11-747"
   },
   {
    "id": "cmu-11-891",
@@ -2611,7 +2611,7 @@
     }
    ],
    "university": "cmu",
-   "url": "https://kabartay.github.io/openunivcourses/#cmu-11-891"
+   "url": "https://www.organokov.com/openunivcourses/#cmu-11-891"
   },
   {
    "id": "nyu-csci-ua-0472",
@@ -2637,7 +2637,7 @@
     }
    ],
    "university": "nyu",
-   "url": "https://kabartay.github.io/openunivcourses/#nyu-csci-ua-0472"
+   "url": "https://www.organokov.com/openunivcourses/#nyu-csci-ua-0472"
   },
   {
    "id": "nyu-ds-ga-1008",
@@ -2683,7 +2683,7 @@
     }
    ],
    "university": "nyu",
-   "url": "https://kabartay.github.io/openunivcourses/#nyu-ds-ga-1008"
+   "url": "https://www.organokov.com/openunivcourses/#nyu-ds-ga-1008"
   },
   {
    "id": "nyu-nyu-ai-school",
@@ -2724,7 +2724,7 @@
     }
    ],
    "university": "nyu",
-   "url": "https://kabartay.github.io/openunivcourses/#nyu-nyu-ai-school"
+   "url": "https://www.organokov.com/openunivcourses/#nyu-nyu-ai-school"
   },
   {
    "id": "uchicago-cmsc-35300",
@@ -2769,7 +2769,7 @@
     }
    ],
    "university": "uchicago",
-   "url": "https://kabartay.github.io/openunivcourses/#uchicago-cmsc-35300"
+   "url": "https://www.organokov.com/openunivcourses/#uchicago-cmsc-35300"
   },
   {
    "id": "uchicago-stat-37710",
@@ -2801,7 +2801,7 @@
     }
    ],
    "university": "uchicago",
-   "url": "https://kabartay.github.io/openunivcourses/#uchicago-stat-37710"
+   "url": "https://www.organokov.com/openunivcourses/#uchicago-stat-37710"
   },
   {
    "id": "uchicago-ttic-31230",
@@ -2827,7 +2827,7 @@
     }
    ],
    "university": "uchicago",
-   "url": "https://kabartay.github.io/openunivcourses/#uchicago-ttic-31230"
+   "url": "https://www.organokov.com/openunivcourses/#uchicago-ttic-31230"
   },
   {
    "id": "caltech-cs-155",
@@ -2852,7 +2852,7 @@
     }
    ],
    "university": "caltech",
-   "url": "https://kabartay.github.io/openunivcourses/#caltech-cs-155"
+   "url": "https://www.organokov.com/openunivcourses/#caltech-cs-155"
   },
   {
    "id": "caltech-cs-156",
@@ -2883,7 +2883,7 @@
     }
    ],
    "university": "caltech",
-   "url": "https://kabartay.github.io/openunivcourses/#caltech-cs-156"
+   "url": "https://www.organokov.com/openunivcourses/#caltech-cs-156"
   },
   {
    "id": "caltech-ai-tools-for-everyone-a-hands-on-learning-lab",
@@ -2903,7 +2903,7 @@
     }
    ],
    "university": "caltech",
-   "url": "https://kabartay.github.io/openunivcourses/#caltech-ai-tools-for-everyone-a-hands-on-learning-lab"
+   "url": "https://www.organokov.com/openunivcourses/#caltech-ai-tools-for-everyone-a-hands-on-learning-lab"
   }
  ],
  "paths": [

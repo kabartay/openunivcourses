@@ -2,120 +2,120 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Free ML Courses: recently added</title>
   <subtitle>New free machine-learning courses and new editions of listed ones.</subtitle>
-  <link rel="alternate" href="https://kabartay.github.io/openunivcourses/"/>
-  <link rel="self" href="https://kabartay.github.io/openunivcourses/feed.xml"/>
-  <id>https://kabartay.github.io/openunivcourses/feed.xml</id>
+  <link rel="alternate" href="https://www.organokov.com/openunivcourses/"/>
+  <link rel="self" href="https://www.organokov.com/openunivcourses/feed.xml"/>
+  <id>https://www.organokov.com/openunivcourses/feed.xml</id>
   <updated>2026-10-19T00:00:00Z</updated>
   <author><name>Free ML Courses</name></author>
   <entry>
     <title>UC Berkeley CS 61A: Structure &amp; Interpretation of Computer Programs: lecture videos, Fall 2021</title>
-    <link rel="alternate" href="https://kabartay.github.io/openunivcourses/#berkeley-cs-61a"/>
-    <id>https://kabartay.github.io/openunivcourses/#berkeley-cs-61a-videos-2021F</id>
+    <link rel="alternate" href="https://www.organokov.com/openunivcourses/#berkeley-cs-61a"/>
+    <id>https://www.organokov.com/openunivcourses/#berkeley-cs-61a-videos-2021F</id>
     <updated>2026-10-19T00:00:00Z</updated>
     <summary>New lecture videos for Fall 2021.</summary>
   </entry>
   <entry>
     <title>Caltech CS 155: Machine Learning and Data Mining</title>
-    <link rel="alternate" href="https://kabartay.github.io/openunivcourses/#caltech-cs-155"/>
-    <id>https://kabartay.github.io/openunivcourses/#caltech-cs-155</id>
+    <link rel="alternate" href="https://www.organokov.com/openunivcourses/#caltech-cs-155"/>
+    <id>https://www.organokov.com/openunivcourses/#caltech-cs-155</id>
     <updated>2026-10-19T00:00:00Z</updated>
     <summary>Covers popular machine learning and data mining methods, practical applications, foundational concepts and recent research developments.</summary>
   </entry>
   <entry>
     <title>Caltech CS 156: Learning from Data</title>
-    <link rel="alternate" href="https://kabartay.github.io/openunivcourses/#caltech-cs-156"/>
-    <id>https://kabartay.github.io/openunivcourses/#caltech-cs-156</id>
+    <link rel="alternate" href="https://www.organokov.com/openunivcourses/#caltech-cs-156"/>
+    <id>https://www.organokov.com/openunivcourses/#caltech-cs-156</id>
     <updated>2026-10-19T00:00:00Z</updated>
     <summary>Machine learning theory, algorithms and applications, balancing mathematical foundations and heuristic approaches with practical implementation.</summary>
   </entry>
   <entry>
     <title>Caltech AI Tools for Everyone: A Hands-On Learning Lab</title>
-    <link rel="alternate" href="https://kabartay.github.io/openunivcourses/#caltech-ai-tools-for-everyone-a-hands-on-learning-lab"/>
-    <id>https://kabartay.github.io/openunivcourses/#caltech-ai-tools-for-everyone-a-hands-on-learning-lab</id>
+    <link rel="alternate" href="https://www.organokov.com/openunivcourses/#caltech-ai-tools-for-everyone-a-hands-on-learning-lab"/>
+    <id>https://www.organokov.com/openunivcourses/#caltech-ai-tools-for-everyone-a-hands-on-learning-lab</id>
     <updated>2026-10-19T00:00:00Z</updated>
     <summary>Hands-on with ChatGPT, Claude, Gemini, NotebookLM and Perplexity for writing, research and design: prompting, assistants and integrations.</summary>
   </entry>
   <entry>
     <title>MIT 6.7960: Deep Learning</title>
-    <link rel="alternate" href="https://kabartay.github.io/openunivcourses/#mit-6-7960"/>
-    <id>https://kabartay.github.io/openunivcourses/#mit-6-7960</id>
+    <link rel="alternate" href="https://www.organokov.com/openunivcourses/#mit-6-7960"/>
+    <id>https://www.organokov.com/openunivcourses/#mit-6-7960</id>
     <updated>2026-10-18T00:00:00Z</updated>
     <summary>Deep learning theory and applications: architectures, geometry, invariances, backpropagation, generalization, vision, NLP and robotics.</summary>
   </entry>
   <entry>
     <title>MIT 6.8300: Advances in Computer Vision</title>
-    <link rel="alternate" href="https://kabartay.github.io/openunivcourses/#mit-6-8300"/>
-    <id>https://kabartay.github.io/openunivcourses/#mit-6-8300</id>
+    <link rel="alternate" href="https://www.organokov.com/openunivcourses/#mit-6-8300"/>
+    <id>https://www.organokov.com/openunivcourses/#mit-6-8300</id>
     <updated>2026-10-18T00:00:00Z</updated>
     <summary>Fundamental and advanced computer vision, from early to high-level vision, including machine learning and convolutional networks for vision.</summary>
   </entry>
   <entry>
     <title>MIT 6.864: Advanced Natural Language Processing</title>
-    <link rel="alternate" href="https://kabartay.github.io/openunivcourses/#mit-6-864"/>
-    <id>https://kabartay.github.io/openunivcourses/#mit-6-864</id>
+    <link rel="alternate" href="https://www.organokov.com/openunivcourses/#mit-6-864"/>
+    <id>https://www.organokov.com/openunivcourses/#mit-6-864</id>
     <updated>2026-10-18T00:00:00Z</updated>
     <summary>Syntactic, semantic and discourse processing, with traditional and deep learning methods for extraction, translation, dialogue and summarization.</summary>
   </entry>
   <entry>
     <title>MIT 6.7920: Reinforcement Learning</title>
-    <link rel="alternate" href="https://kabartay.github.io/openunivcourses/#mit-6-7920"/>
-    <id>https://kabartay.github.io/openunivcourses/#mit-6-7920</id>
+    <link rel="alternate" href="https://www.organokov.com/openunivcourses/#mit-6-7920"/>
+    <id>https://www.organokov.com/openunivcourses/#mit-6-7920</id>
     <updated>2026-10-18T00:00:00Z</updated>
     <summary>Mathematical foundations of reinforcement learning: MDPs, dynamic programming, Q-learning, bandits and stochastic approximation.</summary>
   </entry>
   <entry>
     <title>MIT 6.S980: Machine Learning for Inverse Graphics</title>
-    <link rel="alternate" href="https://kabartay.github.io/openunivcourses/#mit-6-s980"/>
-    <id>https://kabartay.github.io/openunivcourses/#mit-6-s980</id>
+    <link rel="alternate" href="https://www.organokov.com/openunivcourses/#mit-6-s980"/>
+    <id>https://www.organokov.com/openunivcourses/#mit-6-s980</id>
     <updated>2026-10-18T00:00:00Z</updated>
     <summary>Covers fundamental and advanced techniques in this field at the intersection of computer vision, computer graphics, and geometric deep learning.</summary>
   </entry>
   <entry>
     <title>MIT 6.7810: Algorithms for Inference</title>
-    <link rel="alternate" href="https://kabartay.github.io/openunivcourses/#mit-6-7810"/>
-    <id>https://kabartay.github.io/openunivcourses/#mit-6-7810</id>
+    <link rel="alternate" href="https://www.organokov.com/openunivcourses/#mit-6-7810"/>
+    <id>https://www.organokov.com/openunivcourses/#mit-6-7810</id>
     <updated>2026-10-18T00:00:00Z</updated>
     <summary>Statistical inference with probabilistic graphical models, a foundation for machine learning, signal processing, AI, computer vision and control.</summary>
   </entry>
   <entry>
     <title>Stanford CS324: Large Language Models</title>
-    <link rel="alternate" href="https://kabartay.github.io/openunivcourses/#stanford-cs324"/>
-    <id>https://kabartay.github.io/openunivcourses/#stanford-cs324</id>
+    <link rel="alternate" href="https://www.organokov.com/openunivcourses/#stanford-cs324"/>
+    <id>https://www.organokov.com/openunivcourses/#stanford-cs324</id>
     <updated>2026-10-18T00:00:00Z</updated>
     <summary>Presents fundamentals about the modeling, theory, ethics, systems aspects and advances of LLMs.</summary>
   </entry>
   <entry>
     <title>Stanford CS25: Transformers United</title>
-    <link rel="alternate" href="https://kabartay.github.io/openunivcourses/#stanford-cs25"/>
-    <id>https://kabartay.github.io/openunivcourses/#stanford-cs25</id>
+    <link rel="alternate" href="https://www.organokov.com/openunivcourses/#stanford-cs25"/>
+    <id>https://www.organokov.com/openunivcourses/#stanford-cs25</id>
     <updated>2026-10-18T00:00:00Z</updated>
     <summary>Presents latest breakthroughs in AI, from large language models like GPT to applications in art, biology, and robotics.</summary>
   </entry>
   <entry>
     <title>Stanford CS329S: Machine Learning Systems Design</title>
-    <link rel="alternate" href="https://kabartay.github.io/openunivcourses/#stanford-cs329s"/>
-    <id>https://kabartay.github.io/openunivcourses/#stanford-cs329s</id>
+    <link rel="alternate" href="https://www.organokov.com/openunivcourses/#stanford-cs329s"/>
+    <id>https://www.organokov.com/openunivcourses/#stanford-cs329s</id>
     <updated>2026-10-18T00:00:00Z</updated>
     <summary>Provides an iterative framework for developing real-world machine learning systems that are deployable, reliable, and scalable.</summary>
   </entry>
   <entry>
     <title>Stanford CS224G: Building Generative AI Applications</title>
-    <link rel="alternate" href="https://kabartay.github.io/openunivcourses/#stanford-cs224g"/>
-    <id>https://kabartay.github.io/openunivcourses/#stanford-cs224g</id>
+    <link rel="alternate" href="https://www.organokov.com/openunivcourses/#stanford-cs224g"/>
+    <id>https://www.organokov.com/openunivcourses/#stanford-cs224g</id>
     <updated>2026-10-18T00:00:00Z</updated>
     <summary>Project-based course on building production-ready AI applications: reasoning models, agentic workflows and responsible AI development.</summary>
   </entry>
   <entry>
     <title>Stanford CS149: Parallel Computing</title>
-    <link rel="alternate" href="https://kabartay.github.io/openunivcourses/#stanford-cs149"/>
-    <id>https://kabartay.github.io/openunivcourses/#stanford-cs149</id>
+    <link rel="alternate" href="https://www.organokov.com/openunivcourses/#stanford-cs149"/>
+    <id>https://www.organokov.com/openunivcourses/#stanford-cs149</id>
     <updated>2026-10-18T00:00:00Z</updated>
     <summary>Provides a deep understanding of the fundamental principles and engineering trade-offs involved in designing modern parallel computing systems.</summary>
   </entry>
   <entry>
     <title>Stanford CS107: Computer Organization and Systems</title>
-    <link rel="alternate" href="https://kabartay.github.io/openunivcourses/#stanford-cs107"/>
-    <id>https://kabartay.github.io/openunivcourses/#stanford-cs107</id>
+    <link rel="alternate" href="https://www.organokov.com/openunivcourses/#stanford-cs107"/>
+    <id>https://www.organokov.com/openunivcourses/#stanford-cs107</id>
     <updated>2026-10-18T00:00:00Z</updated>
     <summary>Programming in C and machine-level code: data representation, compilation, optimization, computer arithmetic, memory, debugging and performance.</summary>
   </entry>
