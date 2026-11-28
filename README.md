@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://kabartay.github.io/openunivcourses/"><img src="https://img.shields.io/badge/website-browse%20courses-8957e5.svg" alt="Website"></a>
+  <a href="https://www.organokov.com/openunivcourses/"><img src="https://img.shields.io/badge/website-browse%20courses-8957e5.svg" alt="Website"></a>
   <a href="https://github.com/kabartay/openunivcourses/actions/workflows/deploy.yml"><img src="https://github.com/kabartay/openunivcourses/actions/workflows/deploy.yml/badge.svg" alt="Build and deploy"></a>
   <a href="https://github.com/kabartay/openunivcourses/stargazers"><img src="https://img.shields.io/github/stars/kabartay/openunivcourses?style=flat&color=yellow" alt="GitHub stars"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License: MIT"></a>
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://kabartay.github.io/openunivcourses/"><strong>Browse the courses →</strong></a>
+  <a href="https://www.organokov.com/openunivcourses/"><strong>Browse the courses →</strong></a>
 </p>
 
 ## What it is
@@ -34,10 +34,10 @@ recent edition or the one whose lectures were recorded.
   topic and courses with lecture videos. Press `/` to jump to the search box. The search and
   filters stay in the address, so a filtered view can be shared.
 - **Start here**: a few short learning paths through the list, for when you are not sure where to begin.
-- **Recently added**, a **New** badge on new courses, and an [Atom feed](https://kabartay.github.io/openunivcourses/feed.xml) of additions.
+- **Recently added**, a **New** badge on new courses, and an [Atom feed](https://www.organokov.com/openunivcourses/feed.xml) of additions.
 - **Three color themes**, Paper, Slate and Dark, picked at the top right. Dark follows the
   device setting until you choose.
-- **The data as JSON**: [`courses.json`](https://kabartay.github.io/openunivcourses/courses.json), for anyone who wants to reuse the list.
+- **The data as JSON**: [`courses.json`](https://www.organokov.com/openunivcourses/courses.json), for anyone who wants to reuse the list.
 
 ## What's in it
 
@@ -143,6 +143,19 @@ The site is built for the `/openunivcourses` path. To serve it from another addr
 at build time, for example `SITE=https://www.example.com BASE_PATH=/courses npm run build`.
 When the same site is served from two addresses, set `CANONICAL_URL` to the primary one so
 search engines treat the other as a copy.
+
+### Where it is served
+
+- **https://www.organokov.com/openunivcourses/** is the primary address. The portfolio site on
+  Render has a rewrite rule, `/openunivcourses/*` → `https://kabartay.github.io/openunivcourses/*`,
+  so Render fetches each page from GitHub Pages and the address bar stays on organokov.com.
+  `https://www.organokov.com/courses` redirects there. The rules live in the Render dashboard
+  (portfolio service → Redirects/Rewrites), not in this repo.
+- **https://kabartay.github.io/openunivcourses/** is where GitHub Pages publishes the build. It
+  works the same; the deploy workflow builds with `CANONICAL_URL` set to the organokov.com
+  address, so every page, the feed and `courses.json` name organokov.com as the canonical home.
+
+Because the path is the same (`/openunivcourses`) on both, one build serves both addresses.
 
 ## More from the author
 
