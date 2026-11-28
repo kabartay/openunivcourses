@@ -33,6 +33,10 @@ jobs:
 
       - name: Validate data and build
         run: npm run build
+        env:
+          # The site is also served at www.organokov.com/openunivcourses (a Render rewrite on the
+          # portfolio); that address is the canonical one, so search engines treat github.io as a copy.
+          CANONICAL_URL: https://www.organokov.com/openunivcourses/
 
       - name: Keep the build for the deploy job
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
